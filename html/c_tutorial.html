@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Tutorials</title>
+    <link rel="stylesheet" href="../css/main1.css"/>
+  </head>
+ <body>
+   <nav class="navbar">
+    <div class="logo">JK <p>Learning Point</p></div>
+    <div class="menu">
+      <ul class="navbar-menu">
+        <li><a href="../html/index.html">Home</a></li>
+
+        <li>
+          <a href="#" onclick="toggleSubmenu(event, 'tutorials')">Tutorials</a>
+          <ul class="submenu" id="tutorials">
+             <li><a href="../html/html_tutorial.html">HTML</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a></li>
+             <li><a href="../html/c_tutorial.html">C</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'C++')">C++</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Java')">Java</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Python')">Python</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Git')">Git</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a></li>
+          </ul>
+
+        </li>
+
+        <li>
+          <a href="#" onclick="toggleSubmenu(event, 'interview')">Interview Questions</a>
+          <ul class="submenu" id="interview">
+             <li><a href="../html/interview_QA/html_QA.html">HTML</a></li>
+              <li><a href="../html/interview_QA/css_QA.html">CSS</a></li>
+              <li><a href="../html/interview_QA/js_QA.html">JavaScript</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C')">C</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C++')">C++</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Java')">Java</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Python')">Python</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Git')">Git</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Linux')">Linux</a></li>           
+          </ul>
+        </li>
+
+        <li><a href="#Contact">Content</a></li>
+      </ul>
+       
+      <a href="../html/login.html" id="authLink" class="btnn">Logout</a>
+    </div>
+    </div>
+  </nav>
+
+     <div class="sub_Navigation"><!-- Scroll Buttons -->
+               
+        <div id="scroll_left_btn" class="scroll-btn">&#10094;</div>
+        <div id="scroll_right_btn" class="scroll-btn">&#10095;</div>
+
+            <!-- Sub Navigation Bar -->
+             
+            <div id="subnav">
+                <a href="html_tutorial.html">HTML</a>
+                <a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a>
+                <a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a>
+                <a href="c_tutorial.html">C</a>
+                <a href="../html/" onclick="comingSoon(event,'C++')">C++</a>
+                <a href="../html/" onclick="comingSoon(event,'Java')">Java</a>
+                <a href="../html/" onclick="comingSoon(event,'Python')">Python</a>
+                <a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a>
+                <a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a>
+                <a href="../html/" onclick="comingSoon(event,'SQL')">SQL</a>
+                <a href="../html/" onclick="comingSoon(event,'MongoDB')">MongoDB</a>
+                <a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a>
+                <a href="../html/" onclick="comingSoon(event,'React')">React</a>
+                <a href="../html/" onclick="comingSoon(event,'jQuery')">jQuery</a>
+                <a href="../html/" onclick="comingSoon(event,'Excel')">Excel</a>
+                <a href="../html/" onclick="comingSoon(event,'XML')">XML</a>
+                <a href="../html/" onclick="comingSoon(event,'Git')">Git</a>
+                <a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a>
+                <a href="../html/" onclick="comingSoon(event,'DSA')">DSA</a>
+                <a href="../html/" onclick="comingSoon(event,'Aptitude')">Aptitude</a>
+                <a href="../html/" onclick="comingSoon(event,'Reasoning')">Reasoning</a>
+                <a href="../html/" onclick="comingSoon(event,'Verbal')">Verbal</a>
+           </div>
+  </div>
+        <div class="tab-container">
+          <aside class="tab">
+  
+            <h1 style="padding:40px ;"> C Tutorial</h1>
+            <button class="tablinks" onclick="openCity(event,'History of C')" id="defaultOpen"> History of 'C'</button>
+            <div class="drop">
+              <button class="tablinks" onclick="openCity(event,'Features of C')">&sdot; Features of C</button>
+           </div>
+            <button class="tablinks" onclick="openCity(event,'Structure of C program')">Structure of C program </button>
+            <button class="tablinks"  onclick="openCity(event,'C character')">C character</button><div class="drop">
+            <button class="tablinks" onclick="openCity(event,'set')">&sdot; set</button>
+            <button class="tablinks" onclick="openCity(event,' Tokens')">&sdot; Tokens</button>
+            <button class="tablinks" onclick="openCity(event,' Constants')"> &sdot; Constants</button>
+            <button class="tablinks" onclick="openCity(event,' Variables')">&sdot; Variables</button>
+            <button class="tablinks" onclick="openCity(event,' Keywords')">&sdot; Keywords </button>
+            <button class="tablinks" onclick="openCity(event,'Identifiers')">&sdot; Identifiers</button></div>
+            <button class="tablinks" onclick="openCity(event,' C data types ')"> C data types </button>
+            <button class="tablinks" onclick="openCity(event,' C operators ')"> C operators </button>
+            <button class="tablinks" onclick="openCity(event,'Standard I/O in C ')">Standard I/O in C </button>             
+            <button class="tablinks" onclick="openCity(event,'Applying if and Switch')">Applying if and Switch</button>
+            <button class="tablinks" onclick="openCity(event,'Statements')">Statements</button>
+         </aside>
+
+          <div id="History of C" class="tabcontent">
+
+          <h1 style="padding: 40px;">C Language:</h1>
+          <h2> Introduction</h2>&nbsp;&nbsp;
+          <p>C programming is a general-purpose, procedural, imperative computer programming language developed in 1972 by Dennis Ritchie at the Bell Telephone Laboratories to develop the Unix operation system. 
+          </p>&nbsp;&nbsp;
+         
+          <h2> History of C</h2>&nbsp;&nbsp;
+          <p>The root of modern language is ALGOL, introduced in the early 1960’s. It was first computer
+            language to use a block structure. Although it never became popular in USA, it was widely used
+            in Europe. ALGOL gave the concept of structured programming.
+         </p>&nbsp;
+      <p>In 1967, Martin Richards developed a
+        language called BCPL (Basic Combined
+        Programming Language) primarily used for
+        writing system software.</p>&nbsp;<p>
+        In 1970, Ken Thompson created a language
+        using many features of BCPL and called it
+        simply B. B was used to create early versions
+        of UNIX operating system at Bell
+        Laboratories.</p>&nbsp;<p>
+        C was evolved from ALGOL, BCPL, and B
+        by Dennis Ritchie at the Bell Laboratories in
+        1972. C uses many concepts from these
+        languages and added the concept of data
+        types and other powerful features.</p>&nbsp;<p>
+        Brian Kerningham and Dennis Ritchie
+        published a book “The C Programming Language”, later the language came to be known as
+        “K&R C”</p>&nbsp;<p>
+        In 1983 ANSI (American National Standards Institute) appointed a committee, this committee
+        approved a version of C in 1989 which is now known as ANSI C. In 1990 it was approved by the
+        International Standards Organization (ISO) and this version of C is also referred to C89
+        </p>&nbsp;&nbsp;
+       <h3>Why Learn C?</h3>&nbsp;&nbsp; 
+        <p>It is one of the most popular programming languages in the world
+        </p><p>If you know C, you will have no problem learning other popular programming languages such as Java, Python, C++, C#, etc, as the syntax is similar
+        </p><p>C is very fast, compared to other programming languages, like Java and Python
+        </p><p>C is very versatile; it can be used in both applications and technologies</p>
+        &nbsp;&nbsp; <h3>C Advantages</h3>&nbsp;&nbsp; 
+        <p>&sdot; Open-Source</p> 
+        <p>&sdot; Easy to learn</p>
+        <p>&sdot; It can handle low-level activities</p>
+       <p>&sdot; Structure Programming Language</p> 
+       <p>&sdot;  Build in Functions Suitable choice for implementing data structures and algorithms </p> 
+       <p>&sdot;  Portable Language</p> 
+       <p>&sdot; Building block for many programs  </p> 
+       <p> &sdot; Powerful and Efficient </p>
+        <p>&sdot;  Is a procedural language   </p> 
+        <p>&sdot; middle-level language  </p> <p>&sdot; Dynamic memory allocation  </p> <p>&sdot;  System programming </p> 
+      
+       &nbsp;&nbsp; <h3>C Disadvantages</h3>&nbsp;&nbsp; 
+      <p>&sdot; Does not support OOPS concepts</p>
+      <p>&sdot; No implementation of namespaces</p>
+      <p>&sdot; Does not exhibit exception handling </p>
+      <p>&sdot; Run-time Check: Error are detected not during the code but only after executing the code. it makes troubleshooting Complex for beginner program</p>
+      
+      </div>
+      <div id="Features of C" class="tabcontent">
+      <h3>Features Of C</h3>&nbsp;&nbsp;
+    <p><strong>1. Simple:</strong> C is a simple language in the sense that it provides structured approach (to
+    break the problem into parts), rich set of library functions, data types etc.
+    </p>&nbsp;<p><strong>2. Portable:</strong> This feature refers to use of C language program on different platforms
+    without any change in configuration.
+    </p>&nbsp;<p><strong>3. Structured Programming Language:</strong> C is a structured programming language in the
+    sense that we can break the program into parts using functions. So, it is easy to
+    understand and modify.
+    </p>&nbsp;<p><strong>4. Speed:</strong> The compilation and execution time of C language is fast.
+    </p>&nbsp;<p><strong>5. Extensible:</strong> C language is extensible because it can easily adopt new features
+    </p>&nbsp;<p><strong>6. Case Sensitive:</strong> C is a case sensitive, that is it can differentiate the character is either
+    upper case or lower case.
+    </p>&nbsp;<p><strong>7. Pointer:</strong> C provides the feature of pointers. We can directly interact with the memory by
+    using the pointers.
+    </p>&nbsp;<p><strong>8. Recursion:</strong> In C, we can call the function within the function.
+    </p>&nbsp;<p><strong>9. Rich Library:</strong> C provides a lot of in-built functions that makes the development fast.
+    </p>&nbsp;<p><strong>10. Memory Management:</strong> It supports the feature of dynamic memory allocation.
+    </p>&nbsp;&nbsp;
+    <h3>Applications Of C</h3>&nbsp;&nbsp;
+    <p>1. Used in embedded systems </p>
+    <p>2. Developing system software</p>
+    <p>3. For Developing application software</p>
+    <p>4. For Android</p>
+    <p>5. Browsers</p>
+    <p>6. Database </p>
+    <p>7. OS for Desktop on mobile phone</p>
+    <p>8. Compilers </p>
+    <p>9. Computer and mobile games</p>
+    <p>10. Network devices</p>
+    <p>11. GUI(Graplical User Interpes) application </p>
+     <p>12. New programming platform</p>
+      <p>13. Medical Applications</p>
+      <p>14. UNIX Kernal </p>
+    </div>
+
+<div  id="Structure of C program" class="tabcontent">
+      <h1 style="padding: 40px;">Structure of C program</h1>&nbsp;&nbsp;
+      <p>A C program can be created as group of building blocks called as “functions”.</p><p> A C function
+        contains set of statements to perform specific tasks.</p><p> The basic structure of C program is as
+        follows:</p>&nbsp;&nbsp;&nbsp;
+    <div style="border: 1px solid black; width: 50pc; padding-left: 30px;">&nbsp;&nbsp;
+     <pre style="font-size: 19px;">
+<strong>Documentation Section</strong>    (comment lines)
+<strong>Link Section</strong>           (to link from system library)
+<strong>Definition Section 
+        Global Declaration Section
+     main()              function Section
+       { 
+            Declaration Part
+            Executable part
+       } 
+      Subprogram section
+       function -1
+       function -2
+       .........
+       function -n </strong>             (user-defined functions)
+      </pre> 
+    </div>
+    &nbsp;&nbsp;&nbsp;
+     <h4>1. Documentation section </h4>&nbsp;&nbsp;
+    <p>This section contains comment lines which include the name of the program, the name
+      of the program, Name of the  the author/Programmer, Date of the program, Time of the program, Description of the program and other details like time and date of writing the program. </p><p>It contains a set of comments lines. These are ignored by C compiler. Any
+block of comment lines start with /* and ends with */</p>&nbsp;&nbsp;
+<p>EXAMPLE:</p><p>
+
+/*Documentation Section:</p><p>
+Program Name: Program to find the area of circle</p><p>
+Author: Reddy</p><p>
+Date : 12/01/2021</p><p>
+Time : 10 AM</p><p>
+*/</p>&nbsp;&nbsp;
+
+  <h4>2. Link section –</h4>&nbsp;&nbsp;<p>
+The link section consists of the header files of the functions that are used in the program. It
+provides instructions to the compiler to link functions from the system library such as pre-processor directive “include”
+</p>&nbsp;&nbsp;
+<pre>Ex: 
+  
+         #include < stdio.h>
+         #include< conio.h>
+</pre>&nbsp;&nbsp;
+<h4>4. Definition section –</h4>&nbsp;&nbsp; <p>All the symbolic constants are written in the definition section.
+</p>&nbsp;&nbsp;<p>Ex: #define PI 3.1428</p>&nbsp;&nbsp;
+<h4>5. Global declaration section –</h4>&nbsp;&nbsp;<p> It contains variables (also called as global variables) that
+are used in more than one function and scope is valid throughout the program.
+</p>&nbsp;&nbsp;
+<pre>
+Ex: 
+
+int c;
+void main( )
+{
+….
+}
+</pre>&nbsp;&nbsp;
+<h4>6. main( ) function section -</h4>&nbsp;&nbsp; <p>Every C program contains one main( ) function section. This
+section contains two parts, declaration part and executable part. These parts placed in
+between the opening and closing braces.</p>&nbsp;&nbsp;
+<p>The declaration part declares all variable used in execution part. The program
+execution begins at the opening brace and ends at the closing brace. All the statements in
+the declaration and executable parts end with semicolon (;).</p>&nbsp;&nbsp;
+<pre>
+Ex: 
+
+void main( )
+{
+int a=10;
+printf ( “%d”, &a);
+}</pre>&nbsp;&nbsp;
+<h4>7. Subprogram section –</h4>&nbsp;&nbsp; <p>It contains all the user-defined functions that are called in the
+main( ) function. User defined functions are placed after the main( ) function
+</p>&nbsp;&nbsp;
+<pre>
+Ex: 
+
+void print( );
+void main( )
+{
+print( );
+}
+void print( )
+{
+printf(“user defined function”);
+}
+
+Example:
+
+/* program Name :area of circle .c
+Author Name:jk 
+Date:16/5/2024 
+Description:program to find the Area of a circle 
+input:user has to enter radic
+
+</pre>&nbsp;&nbsp;&nbsp;&nbsp;
+    </div>
+    <div  id="Structure of C program" class="tabcontent"> 
+
+    </div>
+<div id="Set" class="tabcontent"><h2>C Character Set</h2><p>Character sets used in C.</p></div>
+<div id="Tokens" class="tabcontent"><h2>Tokens in C</h2><p>Tokens are the smallest individual units in a program.</p></div>
+<div id="Constants" class="tabcontent"><h2>Constants in C</h2><p>Constants are fixed values used in C programs.</p></div>
+<div id="Variables" class="tabcontent"><h2>Variables in C</h2><p>Variables store values for processing in a program.</p></div>
+<div id="Keywords" class="tabcontent"><h2>Keywords in C</h2><p>Keywords are reserved words with special meaning.</p></div>
+<div id="Identifiers" class="tabcontent"><h2>Identifiers in C</h2><p>Identifiers are names used for variables, functions, etc.</p></div>
+<div id="DataTypes" class="tabcontent"><h2>C Data Types</h2><p>Data types define the type of data a variable can store.</p></div>
+<div id="Operators" class="tabcontent"><h2>C Operators</h2><p>Operators are symbols used to perform operations.</p></div>
+<div id="IO" class="tabcontent"><h2>Standard I/O in C</h2><p>Input/output functions like printf() and scanf().</p></div>
+<div id="IfSwitch" class="tabcontent"><h2>If and Switch</h2><p>Conditional statements in C.</p></div>
+<div id="Statements" class="tabcontent"><h2>Statements in C</h2><p>Statements control the execution flow.</p></div> 
+</div>
+  
+ <footer style="background-color: rgb(62, 97, 117);">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h1>JK</h1>
+     <h4>Tutorials</h4>
+      <p>Learn, Practice & Succeed</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" class="icons"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://www.instagram.com/" class="icons"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="https://www.linkedin.com/"class="icons"><ion-icon name="logo-linkedin"></ion-icon></a>
+        <a href="https://github.com/" class="icons"><ion-icon name="logo-github"></ion-icon></a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Languages</h3>
+      <a href="../html/c_tutorial.html" class="learn">C</a>
+      <a href="../html/" onclick="comingSoon(event,'C++')" class="learn">C++</a>
+      <a href="../html/"  onclick="comingSoon(event,'Java')" class="learn">Java</a>
+      <a href="../html/" onclick="comingSoon(event,'Python')"  class="learn">Python</a>
+      <a href="../html/" onclick="comingSoon(event,'PHP')" class="learn">PHP</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Web Technologies</h3>
+      <a href="html_tutorial.html" class="learn">HTML</a>
+      <a href="../html/" onclick="comingSoon(event,'CSS')" class="learn">CSS</a>
+      <a href="../html/" onclick="comingSoon(event,'JavaScript')" class="learn">JavaScript</a>
+      <a href="../html/" onclick="comingSoon(event,'Bootstrap')" class="learn">Bootstrap</a>
+      <a href="../html/" onclick="comingSoon(event,'React')"  class="learn">React</a>
+      <a href="../html/" onclick="comingSoon(event,'jQuery')" class="learn">jQuery</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Database</h3>
+      <a href="../html/" onclick="comingSoon(event,'DBMS')"  class="learn">DBMS</a>
+      <a href="../html/" onclick="comingSoon(event,'MySQL')" class="learn">MySQL</a>
+      <a href="../html/" onclick="comingSoon(event,'SQL')" class="learn">SQL</a>
+      <a href="../html/" onclick="comingSoon(event,'MongoDB')" class="learn">MongoDB</a>
+    </div>
+
+    <div class="footer-section">
+      <h3 id="Contact">Contact</h3>
+      <p>Email: <a href="mailto:jktutorial@gmail.com" style="color: white;">support@deeptips.com</a></p>
+      <p>Phone: +91-1234567890</p>
+      <p>Location: Kadapa, India</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Tips. All rights reserved.</p>
+  </div>
+</footer>
+  <script src="../js/tutorial.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
+</div>
+</body>
+</html>

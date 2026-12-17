@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JK Learning Point Quizz</title>
+  <link rel="stylesheet" href="../css/main1.css">
+  <link rel="stylesheet" href="../css/tutorial.css">
+</head>
+<body>
+<!-- Navigation-->
+<nav class="navbar">
+  <div class="logo">JK <p>Learning Point</p></div>
+  <div class="menu">
+  <ul class="navbar-menu">
+    <li><a href="../html/index.html">Home</a></li>
+       <li class="has-submenu">
+          <a href="#" onclick="toggleSubmenu(event, 'tutorials')">Tutorials</a>
+          <ul class="submenu" id="tutorials">
+             <li><a href="../html/html_tutorial.html">HTML</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a></li>
+             <li><a href="../html/c_tutorial.html">C</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'C++')">C++</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Java')">Java</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Python')">Python</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Git')">Git</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a></li>
+           </ul>
+    </li>
+    <li class="has-submenu">
+      <a href="#" onclick="toggleSubmenu(event, 'interview')">Interview Questions</a>
+     <ul class="submenu" id="interview">
+             <li><a href="../html/interview_QA/html_QA.html">HTML</a></li>
+              <li><a href="../html/interview_QA/css_QA.html">CSS</a></li>
+              <li><a href="../html/interview_QA/js_QA.html">JavaScript</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C')">C</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C++')">C++</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Java')">Java</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Python')">Python</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Git')">Git</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Linux')">Linux</a></li>           
+          </ul>
+    </li>
+    <li><a href="#quiz-section">Quizz</a></li>
+    <li><a href="#PDF">PDF</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#" onclick="logout()" class="btn-primary">Log out</a></li>
+ <!--  <li><a class= href="Login"><%=session.getAttribute("name") %></a></li> --> 
+  </ul>
+  </div>
+</nav>
+	<!-- Masthead-->
+<div class="main" >
+  <div class="header">
+    <h1>Welcome to Quizzes</h1>
+    <div class="divider-custom">
+      <div class="divider-line"></div>
+      <div class="divider-icon"><i>0</i></div>
+      <div class="divider-line"></div>
+    </div>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search..." name="search" class="srh" autocomplete="off">   
+      <div id="searchResults" style=" margin-left: 18.5%; width: 31%;"></div>
+    </div>
+  </div>
+<!-- RIGHT MAIN CONTENT -->
+    <div class="content-section"  id="quiz-section">
+      <section>
+          <h1>Start <span style="color:#0e6be4;">Quiz</span></h1>
+        <div class="quiz-grid">
+        <button class="start-btn" onclick="document.location='quiz-html.html'"> HTML</button>
+        <button class="start-btn" onclick="comingSoon(event,'CSS')"> CSS</button>
+        <button class="start-btn" onclick="comingSoon(event,'JAVASCRIPT')"> JAVASCRIPT</button>
+        <button class="start-btn" onclick="comingSoon(event,'SQL')"> SQL</button>
+        <button class="start-btn" onclick="comingSoon(event,'C')"> C</button>
+        <button class="start-btn" onclick="comingSoon(event,'C++')"> C++</button>
+        <button class="start-btn" onclick="comingSoon(event,'JAVA')"> JAVA</button>
+        <button class="start-btn" onclick="comingSoon(event,' Python')"> Python</button>
+       </div>
+     </section>
+   </div>
+	<!-- About Section-->
+<div class="content-section" id="PDF">
+    <section>
+  <h1>Download <span style="color:#0e6be4;">PDFs</span> </h1>
+  <p>Click below to download learning materials in PDF format:</p>
+    <div class="pdf-grid">
+    <a href="../pdf/HTML-Notes.pdf.pdf" download class="download-btn">Download HTML Notes</a>
+    <a href="../pdf/CSS3 Cheat Sheet.pdf" download class="download-btn">Download CSS Cheat Sheet</a>
+ </div>
+</section>
+</div>
+	<!-- Contact Section-->
+<div class="content-section"  id="contact">
+     <section>
+     <h1>Contact <span style="color: #0e6be4;">Me</span></h1>
+    <div class="contact-form">
+      <form id="contactForm">
+      <div class="form-group">
+         <input type="text" id="name" required />
+        <label for="name">Full Name</label>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" required />
+        <label for="email">Email Address</label>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="phone" required />
+        <label for="phone">Phone Number</label>
+      </div>
+      <div class="form-group">
+        <textarea id="message" rows="4" required></textarea>
+        <label for="message">Message</label>
+      </div>
+      <button type="submit" class="snd">Send</button>
+    </form>
+  </div>
+  </section>
+</div>
+	<!-- Footer-->
+    <footer style="background-color: rgb(62, 97, 117);">
+  <div class="footer-container">
+    <!-- Left: Brand -->
+    <div class="footer-section footer-left">
+      <h1>JK</h1>
+      <h4>Tutorials</h4>
+      <p>Learn, Practice & Succeed</p>
+    </div>
+    <!-- Center: Social Icons -->
+    <div class="footer-section footer-center">
+      <h1>Around the Web</h1>
+      <div class="footer-icons">
+        <a href="https://www.facebook.com/"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://www.instagram.com/"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="https://www.linkedin.com/"><ion-icon name="logo-linkedin"></ion-icon></a>
+        <a href="https://github.com/"><ion-icon name="logo-github"></ion-icon></a>
+      </div>
+    </div>
+    <!-- Right: Location -->
+    <div class="footer-section footer-right">
+      <h4 id="Contact">Location</h4>
+      <p>Kadapa, India</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 JK Tutorials. All rights reserved.</p>
+  </div>
+  </div>
+</footer>
+  <script src="../js/tutorial.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
+</body>
+</html>

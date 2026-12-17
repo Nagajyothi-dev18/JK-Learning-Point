@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="../css/tutorial.css">
+  <title>Quiz_QA</title>
+</head>
+<body>
+
+<!-- Info Box (Visible on Load) -->
+<div class="center-box info_box">
+  <div class="info_title">Rules of this Quiz</div>
+  <div class="info-list">
+    <div class="info">1. You will have only <span>15 seconds</span> per each question.</div>
+    <div class="info">2. Once you select your answer, it can't be undone.</div>
+    <div class="info">3. You can't select any option once time goes off.</div>
+    <div class="info">4. You can't exit from the Quiz while you're playing.</div>
+    <div class="info">5. You'll get points on the basis of your correct answers.</div>
+  </div>
+  <div class="buttons">
+    <button class="quit" id="quitBtn1" >Exit Quiz</button>
+    <button class="restart" id="continueBtn">Continue</button>
+  </div>
+</div>
+
+<!-- Quiz Box -->
+<div class="center-box quiz_box hide">
+  <header>
+    <div class="title">Quiz Application</div>
+    <div class="timer">
+      <div class="time_left_txt">Time Left</div>
+      <div class="timer_sec">15</div>
+    </div>
+  </header>
+  <div class="time_line"></div>
+  <section>
+    <div class="que_text"></div>
+    <div class="option_list"></div>
+  </section>
+  <footer>
+    <div class="total_que"></div>
+    <button class="next_btn">Next Question</button>
+  </footer>
+</div>
+
+<!-- Result Box -->
+<div class="center-box result_box hide">
+  <div class="icon">🏆</div>
+  <div class="complete_text">You've completed the Quiz!</div>
+  <div class="score_text"></div>
+  <div class="buttons">
+    <button class="restart" id="restartBtn">Replay Quiz</button>
+    <button class="quit" id="quitBtn2">Quit Quiz</button>
+  </div>
+</div>
+  <script src="../js/tutorial.js"></script>
+</body>
+</html>

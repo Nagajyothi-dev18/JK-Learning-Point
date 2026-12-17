@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Questions and Answers</title>
+</head>
+<style>
+     h5{
+        background-color: rgb(108, 118, 118);
+        color: white;
+        padding:  10px 10px 10px 40px;
+        width: 60pc;
+    }
+    p ,ul{
+      padding: 20px;  
+      width: 60pc;
+    }
+      h1{
+     
+      text-decoration: underline;
+      color: rgb(3, 67, 74);
+      padding: 50px;
+    }
+   
+</style>
+<body>
+   
+  <h1 >CSS interview questions</h1>
+<h5>1. What is CSS?</h5>
+<p>CSS stands for Cascading Style Sheets. It is used to style and layout web pages — for example, to change fonts, colors, spacing, and positioning of HTML elements.</p>
+
+<h5>2. What are the different types of CSS?</h5>
+<p>There are three types of CSS: <br>
+1. Inline CSS – applied directly to an HTML element using the style attribute.<br>
+2. Internal CSS – defined within a &lt;style&gt; tag inside the &lt;head&gt; section of an HTML document.<br>
+3. External CSS – written in separate .css files and linked to the HTML document using the &lt;link&gt; tag.</p>
+
+<h5>3. What is the difference between "id" and "class" selectors in CSS?</h5>
+<p>An "id" selector targets a single, unique element and is prefixed with `#`, while a "class" selector targets multiple elements and is prefixed with `.`. For example:<br>
+<code>#header { color: red; }</code><br>
+<code>.menu { font-size: 14px; }</code></p>
+<h5>4. Why do we use CSS?</h5>
+<ul>
+<i>We use CSS because of the following reasons:<i>
+<li>CSS Saves Time: You can write CSS once and reuse the same sheet on multiple HTML pages.</li>
+<li>Easy Maintenance: To make a global change simply change the style, and all elements in all the webpages will be updated automatically.</li>
+<li>Search Engines: CSS is considered a clean coding technique, which means search engines won’t have to struggle to “read” its 0content.</li></ul>
+<h5>5. What are the advantages of CSS?</h5>
+<ul>
+<li>CSS plays an important role, by using CSS you simply got to specify a repeated style for an element once & use it multiple times because CSS will automatically apply the required styles.</li>
+<li>The main advantage of CSS is that style is applied consistently across a variety of sites. One instruction can control several areas which are advantageous.</li>
+<li>Web designers need to use a few lines of programming for every page improving site speed.</li>
+<li>Cascading sheet not only simplifies website development but also simplifies maintenance as a change of one line of code affects the whole website and maintenance time.</li></ul>
+<h5>4. What are the disadvantages of CSS?</h5>
+<ul>
+<li>CSS, CSS 1 up to CSS3, result in creating confusion among web browsers.</li>
+<li>With CSS, what works with one browser might not always work with another. The web developers need to test for compatibility, running the program across multiple browsers.</li>
+<li>Thee exists a scarcity of security.</li>
+<li>After making the changes we need to confirm the compatibility if they appear. A similar change affects all the browsers.</li></ul>
+<h5 class="question">7. Describe the differences between CSS Grid and Flexbox.</h5>
+<p class="answer">CSS Grid is a two-dimensional layout system, while Flexbox is one-dimensional. Grid is used for overall layout structure, while Flexbox is ideal for distributing space and aligning items within a container along a single axis.</p>
+
+<h5 class="question">8. What is responsive web design, and how do you achieve it?</h5>
+<p class="answer">Responsive web design is an approach to design and coding that makes web pages render well on various devices and screen sizes. Achieve it through media queries, flexible grids, and fluid images.</p>
+
+<h5 class="question">9. Explain the "box model" in CSS.</h5>
+<p class="answer">The box model describes how elements on a web page are rendered. It consists of content, padding, border, and margin, and these properties determine the element's total size.</p>
+
+<h5 class="question">10. What are the benefits of using a CSS preprocessor like Sass or Less?</h5>
+<p class="answer">They provide features like variables, nesting, functions, and mixins, which improve code reusability, maintainability, and organization.</p>
+
+<h5 class="question">11. What is CSS and what are its key features?</h5>
+<p class="answer">CSS is a stylesheet language used to describe the presentation of HTML documents. Key features include layout control, text styling, color management, spacing, and responsive design.</p>
+
+<h5 class="question">12. Explain the difference between inline, internal, and external CSS.</h5>
+<p class="answer">Inline CSS is added via the style attribute in an element. Internal CSS is within a &lt;style&gt; tag in the head section. External CSS is written in a separate file and linked via the &lt;link&gt; tag.</p>
+
+<h5 class="question">13. What is the CSS box model and what are its components?</h5>
+<p class="answer">The box model includes content, padding, border, and margin. These determine how space is used around HTML elements.</p>
+
+<h5 class="question">14. How do you center a block element horizontally using CSS?</h5>
+<p class="answer">Use <code>margin: auto;</code> on a block element with a defined width. For example: <code>.center { width: 50%; margin: auto; }</code></p>
+
+<h5 class="question">15. What are CSS selectors and what are the different types?</h5>
+<p class="answer">Selectors target HTML elements for styling. Types include: universal (*), element, class (.), ID (#), attribute ([attr]), pseudo-class (:), and pseudo-element (::).</p>
+
+<h5 class="question">16. Explain the difference between absolute, relative, fixed, and sticky positioning in CSS.</h5>
+<p class="answer">Relative: positioned relative to itself. Absolute: to nearest positioned ancestor. Fixed: to the viewport. Sticky: switches from relative to fixed based on scroll.</p>
+
+<h5 class="question">17. What is Flexbox and how is it used in CSS?</h5>
+<p class="answer">Flexbox is a layout model for aligning and distributing space within containers. It works on one axis at a time (row or column) using <code>display: flex;</code>.</p>
+
+<h5 class="question">18. How do you create a responsive design in CSS?</h5>
+<p class="answer">Use media queries, fluid grids, and flexible units like %, em, rem. Example: <code>@media (max-width: 600px) { .container { width: 100%; } }</code></p>
+
+<h5 class="question">19. What are CSS preprocessors and name a few popular ones.</h5>
+<p class="answer">They extend CSS with features like variables and functions. Popular ones include Sass, LESS, and Stylus.</p>
+
+<h5 class="question">20. How do you implement CSS animations?</h5>
+<p class="answer">Define using <code>@keyframes</code> and apply with <code>animation</code>. Example: <code>@keyframes fade { from {opacity: 0;} to {opacity: 1;} }</code> and <code>.box { animation: fade 2s; }</code></p>
+ 
+</body>
+</html>

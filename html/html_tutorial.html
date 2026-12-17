@@ -1,0 +1,2141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tutorials</title>
+  <link rel="stylesheet" href="../css/main1.css"/> 
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">JK <p>Learning Point</p></div>
+    <div class="menu">
+      <ul class="navbar-menu">
+        <li><a href="../html/index.html">Home</a></li>
+
+        <li>
+          <a href="#" onclick="toggleSubmenu(event, 'tutorials')">Tutorials</a>
+          <ul class="submenu" id="tutorials">
+             <li><a href="../html/html_tutorial.html">HTML</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a></li>
+             <li><a href="../html/c_tutorial.html">C</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'C++')">C++</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Java')">Java</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Python')">Python</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Git')">Git</a></li>
+             <li><a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a></li>
+          </ul>
+
+        </li>
+
+        <li>
+          <a href="#" onclick="toggleSubmenu(event, 'interview')">Interview Questions</a>
+          <ul class="submenu" id="interview">
+             <li><a href="../html/interview_QA/html_QA.html">HTML</a></li>
+              <li><a href="../html/interview_QA/css_QA.html">CSS</a></li>
+              <li><a href="../html/interview_QA/js_QA.html">JavaScript</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C')">C</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C++')">C++</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Java')">Java</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Python')">Python</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Git')">Git</a></li>
+              <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Linux')">Linux</a></li>           
+          </ul>
+        </li>
+
+        <li><a href="#Contact">Content</a></li>
+      </ul>
+       
+      <a href="login.html" id="authLink" class="btnn">Logout</a>
+    </div>
+    </div>
+  </nav>
+
+  <div class="sub_Navigation">
+               <!-- Scroll Buttons -->
+      <div id="scroll_left_btn" class="scroll-btn">&#10094;</div>
+      <div id="scroll_right_btn" class="scroll-btn">&#10095;</div>
+
+            <!-- Sub Navigation Bar -->
+
+            <div id="subnav">
+                <a href="html_tutorial.html">HTML</a>
+                <a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a>
+                <a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a>
+                <a href="c_tutorial.html">C</a>
+                <a href="../html/" onclick="comingSoon(event,'C++')">C++</a>
+                <a href="../html/" onclick="comingSoon(event,'Java')">Java</a>
+                <a href="../html/" onclick="comingSoon(event,'Python')">Python</a>
+                <a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a>
+                <a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a>
+                <a href="../html/" onclick="comingSoon(event,'SQL')">SQL</a>
+                <a href="../html/" onclick="comingSoon(event,'MongoDB')">MongoDB</a>
+                <a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a>
+                <a href="../html/" onclick="comingSoon(event,'React')">React</a>
+                <a href="../html/" onclick="comingSoon(event,'jQuery')">jQuery</a>
+                <a href="../html/" onclick="comingSoon(event,'Excel')">Excel</a>
+                <a href="../html/" onclick="comingSoon(event,'XML')">XML</a>
+                <a href="../html/" onclick="comingSoon(event,'Git')">Git</a>
+                <a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a>
+                <a href="../html/" onclick="comingSoon(event,'DSA')">DSA</a>
+                <a href="../html/" onclick="comingSoon(event,'Aptitude')">Aptitude</a>
+                <a href="../html/" onclick="comingSoon(event,'Reasoning')">Reasoning</a>
+                <a href="../html/" onclick="comingSoon(event,'Verbal')">Verbal</a>
+           </div>
+  </div>
+<div class="tab-container">
+  <!-- Left Sidebar -->
+  <aside class="tab">
+  
+    <h1 style="padding:40px ;"> HTML Tutorial</h1>
+    <button class="tablinks" onclick="openCity(event,'HTML-Basic')" id="defaultOpen">HTML Basic</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Structure')">HTML Structure</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Doctypes')">HTML Doctypes</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Elements')">HTML Elements</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Tags')">HTML Tags</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Attributes')">HTML Attributes</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Head & Title')">HTML Head & Title</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Headings')">HTML Headings</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Formatting')">HTML Formatting</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Tables')">HTML Tables</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Images')">HTML Images</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Multimedia')">HTML Multimedia</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Links')">HTML Links</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Lists')">HTML Lists</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Forms')">HTML Forms</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Input Types')">HTML Input Types</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Semantic')">HTML Semantic </button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Meta Tags')">HTML Meta Tags</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Block & Inline Elements')">HTML Block & Inline Elements</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Navigation')">HTML Navigation</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Imports(Script Style)')">HTML Imports(Script Style)</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Events Basics')">HTML Events Basics</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Validation')">HTML Validation</button>
+    <button class="tablinks" onclick="openCity(event,'HTML-Canvas')">HTML Canvas</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-SVG')">HTML SVG</button>              
+     <button class="tablinks" onclick="openCity(event,'HTML-APLs')">HTML APLs</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Web Storage')">HTML Web Storage</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Accessibility')">HTML Accessibility</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Frame')">HTML Frame</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Layouts')">HTML Layouts</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Anchors')">HTML Anchors</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-Miscellaneous')">HTML Miscellaneous</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-WebGL')">HTML WebGL</button>
+     <button class="tablinks" onclick="openCity(event,'HTML-SEO Basics')">HTML SEO Basics</button>
+     <button class="tablinks" onclick="openCity(event,'HTML5-Elements')">HTML5 Elements </button>
+     <button class="tablinks" onclick="openCity(event,'HTML5-Features')">HTML5 Features</button> 
+    
+</aside>
+
+<div id="HTML-Basic" class="tabcontent">
+    <h1  style="padding: 40px;">HTML Basic</h1>
+    <h3>What is HTML?</h3>&nbsp;
+    <p>HTML standard for Hyper text markup language, and it is the most widely used language to write web pages.</br> As its name suggests, HTML markup language.</p>
+    &nbsp;<p><strong>Hypertext</strong >&nbsp;&nbsp;refers to the way in which Web pages  (HTML documents)  are linked together when you click a link in a web page, you are using hypertext.</p>
+    &nbsp;<p><strong>Markup Language</strong>&nbsp;&nbsp;describes how HTML works. which a markup language, you simply "mark up" a test document with tags that tell a web browser how to structure it to display.</p>
+    &nbsp;&nbsp;<h3>Features of HTML</h3>
+    <ul style="display:inline; text-align: left; width: 100%; padding: 25px;">
+    <li>HTML is easy to learn and easy to use.</li>&nbsp;
+    <li> HTML tags also help in the SEO of websites.</li>&nbsp;
+    <li> Used with other languages</li>&nbsp;
+    <li>It is platform-independent.</li>&nbsp;
+    <li>Images, videos, and audio can be added to a web page.</li>&nbsp;
+    <li>Hypertext can be added to the text.</li>&nbsp;
+    <li>It is a markup language.</li></ul>    
+    <h3>HTML Advantages</h3>
+    <ul style="display:inline; text-align: left; width: 100%;padding: 25px;"><li>HTML is used to build websites.</li>&nbsp;<li>Flexibility</li>&nbsp;<li>Easy understanding</li>
+      &nbsp;<li>User friendly</li>&nbsp; <li>Independence</li>&nbsp;<li>Troubleshooting</li>&nbsp; <li>Free of course </li></ul>
+    
+        <h3>HTML Disadvantages</h3>
+        <ul style="display:inline; text-align: left; width: 100%;padding: 25px;"><li>You can create only static pages</li>
+          &nbsp;<li>Need to write lot of code for making simple web page</li>&nbsp;
+          <li>Security features are not good in HTML</li>&nbsp; 
+          <li>If we a need to write long code for making a web page then it produces some complexity</li>&nbsp;
+         </ul>
+        
+         <h3>Why learn HTML?</h3>
+         <ul style="display:inline; text-align: left; width: 100%;padding: 25px;">
+          <li>It is a simple markup language. Its implementation is easy.</li>
+          &nbsp; <li>It is used to create a website.</li>
+          &nbsp; <li>Helps in developing fundamentals about web programming.</li></ul>
+          <h3>HTML history</h3>  &nbsp;&nbsp;
+         <p> Html was developed by Berners-Lee in 1991 and its published in 1995. </p><p>Tim Berners-Lee called the father of HTML</p>
+         &nbsp;&nbsp; <h3>HTML Versions</h3>  &nbsp;&nbsp;
+         <p>HTML 1.0 :The first version was released in 1991</p>
+         &nbsp;<p> HTML 2.0 The second version was  released in 1995 </p>
+         &nbsp;<p> HTML 3.2: The third version of HTML developer by W3C in early 1997 and</p>
+         &nbsp;<p>HTML 4.01: The HTML 4.01 version was released in 1999 this version come with the added supported for stylesheets.</p>
+         &nbsp;<p> HTML:5: The latest version of html released in January 2008</p>
+         
+        &nbsp;&nbsp;<h3>Applications of HTML?</h3>
+         <ul style="display:inline; text-align: left; width: 100%;padding: 25px;">
+        <li>Web pages development</li>&nbsp;<li>Responsive UI</li>&nbsp;
+        <li>Internet Navigation</li>&nbsp;<li>Game Developementa</li>
+        &nbsp;<li>Offline Support</li>
+         </ul>
+
+  </div>
+
+<div  id="HTML-Structure" class="tabcontent">
+      <h1 style="padding: 40px;">HTML Structure</h1>
+      <p>All HTML documents follow the same basic structure.They have a head which contains control information used by the browser, server and large body. 
+        The body contains the content that displays on the screen and tags which control flow the content is formatted by the browser. </p>
+        &nbsp;&nbsp;<h4>Getting Started wth Html Programming</h4>&nbsp;&nbsp;
+<p>To write a HTML program, open suitable Notepad. This can be done by clicking the start button and typing "Notepad" at the command prompt.</p>
+&nbsp;<p>Type the code.</p>&nbsp;&nbsp;
+
+    <div style="border: 1px solid black; width: 30pc; padding-left: 30px; background-color: #282A35; color: white;">&nbsp;&nbsp;
+     <pre>
+    &lt;!DOCTYPE html&gt; 
+    &lt;html&gt;
+    &lt;head&gt;</p>
+     
+       &lt;title&gt;Page Title &lt;/title&gt;
+    
+    &lt;/head&gt;
+    &lt;body&gt;
+     
+       &lt;h1&gt;Heading tag &lt;/h1&gt;
+       &lt;p&gt;paragraph tag &lt;/p&gt;
+    
+    &lt;/body&gt;
+    &lt;/html&gt;</pre>&nbsp;&nbsp;
+    </div>
+    &nbsp;<p> Now save the above code: Select File > Save as in the Notepad menu and </br></br>The files must be saved with, Name the file "filename.html" and set the encoding to UTF-8.
+    </p>&nbsp;<p>Once created, this file can be opened in any web browser (Double click on the file, or right-click - and choose "Open with"). 
+    </p>&nbsp;&nbsp;&nbsp;
+    <h5>These are the tags used in the explain:</h5>&nbsp;&nbsp;
+     <p>&lt;!DOCTYPE html&gt; : Specifies the document type and version of HTML being used.</p>&nbsp;
+     <p>&lt;html&gt; : The Root element of the HTML document. Contains all other HTML elements.</p> &nbsp;
+     <p>&lt;head&gt; : Contains meta-information about the document. like character encoding, title, etc.</p>&nbsp;
+     <p>&lt;title&gt;: Sets the title of the document displayed in the browser.</p>&nbsp;
+     <p>&lt;body&gt; : Contains the visible content of the document </p>&nbsp;
+     <p>&lt;h1&gt; : Represents a top-level heading.</p>&nbsp;
+     <p>&lt;p&gt; : Represents a paragraph of text.</p>&nbsp;&nbsp;
+     <p><b>Note: </b>In HTML every tag must have an end tag, <b>For Example,</b> if you are inserting a
+      paragraph with &lt;p&gt; it should have an end tag &lt;/p&gt;, There are some exception tags that
+      don't have an end tag like &lt;!DOCTYPE html&gt;, &lt;br&gt;</p>
+</div>
+
+<div id="HTML-Doctypes" class="tabcontent">
+  <h1 style="padding: 40px; word-spacing: 20px;">HTML DOCTYPE</h1>&nbsp;&nbsp;
+  <P style="font-size: larger;">The purpose of the &lt;!DOCTYPE&gt; declaration at the beginning of an HTML document is to inform the web browser about the version and type of HTML being used in the document.</P>
+  &nbsp;<P style="font-size: larger;">The &lt;!DOCTYPE&gt; declaration should always be included at the top of the HTML document, before the &lt;html&gt; tag for HTML5 the recommended declaration</p>&nbsp;&nbsp;
+  <h5 style="font-size: larger;">Case Insensitivity</h5>&nbsp;&nbsp;
+  <p style="font-size: larger;">the following DOCTYPEs are also valid:</p>&nbsp;
+<div style="border: 1px solid black; width: 30pc; padding: 30px; background-color: #282A35; color: white;">
+   <pre>
+  &lt;!doctype html&gt;
+  
+  &lt;!DOCTYPE html &gt;
+  
+  &lt;!dOCtyPe html&gt;
+ 
+  &lt;!DocTYpe html&gt;</pre></div>
+</div>
+
+<div id="HTML-Elements" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Elements</h1>&nbsp;&nbsp;
+  <P> An element usually consists of an opening tag (&lt;element_name&gt;), a closing tag (&lt;element_name&gt;), which contain the
+    element's name surrounded by angle brackets, and the content in between:</P>&nbsp;
+  <P>&lt;element_name&gt; Content goes here... &lt;/element_name&gt;</P>&nbsp;
+  <P>Examples of some HTML elements:</P>&nbsp;
+  <P>&lt;h1&gt; My First Heading  &lt;/h1&gt; </P>&nbsp;
+  <P>&lt;p&gt; My first paragraph.  &lt;/p&gt;</P>&nbsp;
+  <p>There are some HTML elements that don't have a closing tag or any contents. These are called void elements. Void
+  elements include &lt;Img&gt;, &lt;meta&gt;, &lt;link&gt; and &lt;input&gt; </p> &nbsp;
+  </div>
+
+<div id="HTML-Tags" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Tags</h1>
+  <p>A tag is a formal name surrounded by angle brackets.End tags which switch a formal off also contain forward slash. For instance, the following example sets the text to the style 'H1'  and switches that style offbefore processing any more of the document.</p>
+  &nbsp;<p><b>Example</b><br>
+  <br>&lt;h1>Text in an h1 style &lt;/h1><br><br>
+  <b>A number of points should be noted about HTML tags:</b></p>
+  &nbsp; &nbsp;<ol type="1" style="padding-left: 20px;">
+    <li>Tags are delimited by an angled brackets: &lt;h1></li><br>
+    <li>They are not case sensitive:   &lt;HEAD> &lt;hEaD> and &lt;head> are equivalent.</li><br>
+    <li>Styles must be switched offby an end tag.</li><br>
+    <li>Some characters have to be replaced in the text by escape sequences,  if '<'  was not escaped the browser would attempt to process anything that followed it as part of a tag.</li><br>
+    <li>While spaces, tabs and  new lines or ignored by the browser, they can be used to make the HTML source more readable without  affecting the way that the page is displayed.</li><br>
+    <li> If a browser does not understand a tag it will usually ignored it.</li><br>
+  </ol>
+ &nbsp; &nbsp; <h4>Basic HTML Page Tags</h4> &nbsp; &nbsp;
+  <table>
+  <tr><th>Tag</th><th>Description</th></tr>
+  <tr><td>&lt;!DOCTYPE&gt;</td><td>It is used to tell the browser the type of document.</td></tr>
+  <tr><td>&lt;html&gt;</td><td>This tag is container for all other HTML tags.</td></tr>
+  <tr><td>&lt;head&gt;</td><td>Tag to define the head portion of the document.</td></tr>
+  <tr><td>&lt;title&gt;</td><td>It is used to set title of the document shown on the browser's tab</td></tr>
+  <tr><td>&lt;body&gt;</td><td>&lt;body&gt; contains all content of HTML document that is shown to the user</td></tr>
+  <tr><td>&lt;h1&gt; to &lt;h6&gt;</td><td>Used to insert headings, h1(Largest) to h6 (Smallest)</td></tr>
+  <tr><td>&lt;p&gt;</td><td>&lt;p&gt; is used to define the paragraph</td></tr>
+  <tr><td>&lt;br&gt;</td><td>Inserts a single line break</td></tr>
+  <tr><td>&lt;hr&gt;</td><td> Defines a thematic change n the content</td></tr>
+  <tr><td>&lt;!--...--&gt;</td><td>Defines a comment</td></tr>
+</table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Headings')"></br>
+
+&nbsp; &nbsp; &nbsp;<h4>HTML Text Formatting</h4> &nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+   <tr><td>&lt;abbr&gt;</td><td>Defines an abbreviation or an acronym</td></tr>
+   <tr><td>&lt;address&gt;</td><td>Used to insert the address</td></tr>
+   <tr><td>&lt;b&gt;</td><td>To make a text bold</td></tr>
+   <tr><td>&lt;bdi&gt;</td><td>Isolates a part of text that might be formatted in a different direction from other text outside it</td></tr>
+   <tr><td>&lt;bdo&gt;</td><td>Overrides the current text direction</td></tr>
+   <tr><td>&lt;blockquote&gt;</td><td>Block Quote an element from another source within a document</td></tr>
+   <tr><td>&lt;cite&gt;</td><td>To insert title of creative work like images, audio, video, etc.</td></tr>
+   <tr><td>&lt;code&gt;</td><td>Used to insert the source code in the document</td></tr>
+   <tr><td>&lt;dfn&gt;</td><td>Specifies a term that is going to be defined within the content</td></tr>
+   <tr><td>&lt;del&gt;</td><td>Defines deleted text</td></tr>
+   <tr><td>&lt;em&gt;</td><td>Used to define emphasised text</td></tr>
+   <tr><td>&lt;ins&gt;</td><td>Defines inserted text</td></tr>
+   <tr><td>&lt;i&gt;</td><td>To make a text italic</td></tr>
+   <tr><td>&lt;kbd&gt;</td><td>Defines keyboard input</td></tr>
+   <tr><td>&lt;mark&gt;</td><td>Used to highlight the text</td></tr>
+   <tr><td>&lt;meter&gt;</td><td>Defines a scalar measurement within a known range</td></tr>
+   <tr><td>&lt;pre&gt;</td><td>Defines pre formated text</td></tr>
+   <tr><td>&lt;progress&gt;</td><td>Represents the progress of a task</td></tr>
+   <tr><td>&lt;q&gt;</td><td>Defines a short quotation</td></tr>
+   <tr><td>&lt;rp&gt;</td><td>Defines what to show in browsers that do not support ruby annotations</td></tr>
+   <tr><td>&lt;rt&gt;</td><td>Defines an explanation/pronunciation of characters (for East Asian typography)</td></tr>
+   <tr><td>&lt;ruby&gt;</td><td>Defines a ruby annotation (for East Asian typography)</td></tr>
+   <tr><td>&lt;s&gt;</td><td>To strikethrough the text</td></tr>
+   <tr><td>&lt;strong&gt;</td><td>Used to show important text, makes a text bold</td></tr>
+   <tr><td>&lt;sub&gt;</td><td>Renders text as subscript (lowered)</td></tr>
+   <tr><td>&lt;sup&gt;</td><td>Renders text as superscript (raised)</td></tr>
+   <tr><td>&lt;small&gt;</td><td>Defines smaller text</td></tr>
+   <tr><td>&lt;samp&gt;</td><td>Defines sample output from a computer program</td></tr>
+   <tr><td>&lt;time&gt;</td><td>Used to insert the date and time</td></tr>
+   <tr><td>&lt;template&gt;</td><td>Defines a container for content that should be hidden when the page loads</td></tr>
+   <tr><td>&lt;u&gt;</td><td>Underline text</td></tr>
+   <tr><td>&lt;var&gt;</td><td>Defines a variable</td></tr>
+   <tr><td>&lt;wbr&gt;</td><td>Defines a possible line-break</td></tr>
+     <tr><th colspan="2"> Not HTML5 suppported</th></tr>
+    <tr><td>&lt;acronym&gt;</td><td>Defines an acronym</td></tr>
+    <tr><td>&lt;big&gt;</td><td>Defines big text</td></tr>
+    <tr><td>&lt;center&gt;</td><td>Defines centered text</td></tr>  
+  <tr><td>&lt;font&gt;</td><td>Font tag obsolete, use Css.(*) </td></tr>
+  <tr><td>&lt;strike&gt;</td><td>Strkeout</td></tr>
+  <tr><td>&lt;tt&gt;</td><td>Typewriter text </td></tr>  
+</table>&nbsp; &nbsp; &nbsp; 
+</br><input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Formatting')"></br>
+ 
+  &nbsp; &nbsp; &nbsp; <h4>HTML Tables Tags</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;table&gt; </td><td>Define a table</td></tr>
+    <tr><td>&lt;thead&gt;</td><td>content Container for table</td></tr>
+    <tr><td>&lt;tbody&gt;</td><td>Groups the body content in a table</td></tr>
+    <tr><td>&lt;tfoot&gt;</td><td>Groups the footer content in a table</td></tr>
+    <tr><td>&lt;th&gt;</td><td>To insert header cell within row</td></tr>
+    <tr><td>&lt;tr&gt;</td><td>To Insert a row within table</td></tr>
+    <tr><td>&lt;td&gt;</td><td>To insert a table cell within row</td></tr>
+    <tr><td>&lt;caption&gt;</td><td>Defines a table caption</td></tr>
+    <tr><td>&lt;colgroup&gt;</td><td>Specifies a group of one or more columns in a table for formatting</td></tr>
+    <tr><td>&lt;col&gt;</td><td>Specifies column properties for each column within a &lt;colgroup&gt; element</td></tr>
+      </table>
+    </br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Tables')"></br>
+  
+&nbsp; &nbsp; &nbsp;<h4>HTML  Images</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;img&gt; </td><td>Defines an image</td></tr>
+    <tr><td>&lt;map&gt;</td><td>Defines an image map</td></tr>
+    <tr><td>&lt;area&gt;</td><td>Defines a clickable area inside an image map</td></tr>
+    <tr><td>&lt;picture&gt;</td><td>Defines a container for multiple image resources</td></tr>
+    <tr><td>&lt;svg&gt;</td><td>Defines a container for SVG graphics</td></tr>
+    <tr><td>&lt;canvas&gt;</td><td>Used to draw graphiics,on the fly, via scripting</td></tr>
+    <tr><td>&lt;figcaption&gt;</td><td>Defines a caption for a &lt;figure&gt; element</td></tr>
+    <tr><td>&lt;figure&gt;</td><td>Specifies self-contained contentelement</td></tr> 
+  </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Images')"></br>
+
+  &nbsp; &nbsp; &nbsp;<h4>HTML Audio & video</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;audio&gt; </td><td>Defines sound content</td></tr>
+    <tr><td>&lt;source&gt;</td><td>Defines multiple media resources for media elements (&lt;video&gt;, &lt;audio&gt;  and &lt;picture&gt;)</td></tr>
+    <tr><td>&lt;track&gt;</td><td>Defines text tracks for media elements (&lt;video&gt; and &lt;audio&gt; )</td></tr>
+    <tr><td>&lt;video&gt;</td><td>Defines a video or movie</td></tr>
+  </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Multimedia')"></br>
+
+  &nbsp; &nbsp; &nbsp;<h4>HTML Links</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;a&gt;</td><td>Defines a hyperlink</td></tr>
+    <tr><td>&lt;link&gt;</td><td>Defines the relationship between a document and an external resource (most used to link to style sheets)</td></tr>
+    <tr><td>&lt;nav&gt;</td><td>Defines navigation links</td></tr>
+ </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Links')"></br>
+
+
+  &nbsp; &nbsp; &nbsp;<h4>HTML Lists</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;ul&gt; &lt;h6&gt;</td><td>To insert unordered list in the web page</td></tr>
+    <tr><td>&lt;ol&gt;</td><td>To insert ordered list in the web page</td></tr>
+    <tr><td>&lt;li&gt;</td><td>Defines a list item</td></tr>
+    <tr><td>&lt;dl&gt;</td><td>To insert description list in the web page, It is arranged in key value pair</td></tr>
+    <tr><td>&lt;dt&gt;</td><td>	Defines a term/name in a description list</td></tr>
+    <tr><td>&lt;dd&gt;</td><td>	Defines a description of a term/name in a description list</td></tr>
+    <tr><th colspan="2">Not supported in HTML5.</th></tr>
+    <tr><td>&lt;dir&gt;</td><td>Defines a directory list</td></tr>
+  </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Lists')"></br>
+
+ &nbsp; &nbsp; &nbsp;<h4>HTML Forms & inputs</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;form&gt;</td><td>	Defines an HTML form for user input</td></tr>
+    <tr><td>&lt;input&gt;</td><td>Defines an input control</td></tr>
+    <tr><td>&lt;textarea&gt;</td><td>Defines a multiline input control (text area)</td></tr>
+    <tr><td>&lt;button&gt;</td><td>Defines a clickable button</td></tr>
+    <tr><td>&lt;select&gt;</td><td>Defines a drop-down list</td></tr>
+    <tr><td>&lt;optgroup&gt;</td><td>Defines a group of related options in a drop-down list</td></tr>
+    <tr><td>&lt;option&gt;</td><td>Defines an option in a drop-down list</td></tr>
+    <tr><td>&lt;label&gt;</td><td>Defines a label for an &lt;input&gt; element</td></tr>
+    <tr><td>&lt;fieldset&gt;</td><td>Groups related elements in a form</td></tr>
+    <tr><td>&lt;legend&gt;</td><td>Defines a caption for a &lt;fieldset&gt; element</td></tr>
+    <tr><td>&lt;datalist&gt;</td><td>Specifies a list of pre-defined options for input controls</td></tr>
+    <tr><td>&lt;output&gt;</td><td>Defines the result of a calculation</td></tr>
+    <tr><td>&lt;iframe&gt;</td><td>Defines an inline frame</td></tr>
+    <tr><th colspan="2">Not supported in HTML5. </th></tr>
+    <tr><td>&lt;frame&gt;</td><td>Defines a window (a frame) in a frameset</td></tr>
+    <tr><td>&lt;frameset&gt;</td><td>Defines a set of frames</td></tr>
+    <tr><td>&lt;noframes&gt;</td><td>Defines an alternate content for users that do not support frames</td></tr>
+  </table>
+  <h5>forms</h5>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Forms')">&nbsp; &nbsp; &nbsp;
+<h5>input</h5>
+ &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Input Types')"></br>
+
+  &nbsp; &nbsp; &nbsp;<h4>HTML Styles and Semantics</h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;style&gt;</td><td>Defines style information for a document</td></tr>
+    <tr><td>&lt;div&gt;</td><td>Defines a section in a document</td></tr>
+    <tr><td>&lt;span&gt;</td><td>Defines a section in a document</td></tr>
+    <tr><td>&lt;header&gt;</td><td>Defines a header for a document or section</td></tr>
+    <tr><td>&lt;hgroup&gt;</td><td>	Defines a header and related content</td></tr>
+    <tr><td>&lt;footer&gt;</td><td>	Defines a footer for a document or section</td></tr>
+    <tr><td>&lt;main&gt;</td><td>	Specifies the main content of a document</td></tr>
+    <tr><td>&lt;section&gt;</td><td>Defines a section in a document</td></tr>
+    <tr><td>&lt;search&gt;</td><td>Defines a search section</td></tr>
+    <tr><td>&lt;article&gt;</td><td>Defines an article</td></tr>
+    <tr><td>&lt;aside&gt;</td><td>Defines content aside from the page content</td></tr>
+    <tr><td>&lt;details&gt;</td><td>Defines additional details that the user can view or hide</td></tr>
+    <tr><td>&lt;dialog&gt;</td><td>Defines a dialog box or window</td></tr>
+    <tr><td>&lt;summary&gt;</td><td>Defines a visible heading for a &lt;details&gt; element</td></tr>
+    <tr><td>&lt;data&gt;</td><td>Adds a machine-readable translation of a given content</td></tr>  
+  </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Semantic')"></br>
+
+  &nbsp; &nbsp; &nbsp; <h4>HTML meta </h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;head&gt;</td><td>Defines information about the document</td></tr>
+    <tr><td>&lt;meta&gt;</td><td>Defines metadata about an HTML document</td></tr>
+    <tr><td>&lt;base&gt;</td><td>Specifies the base URL/target for all relative URLs in a document</td></tr>
+    <tr><th colspan="2">Not supported in HTML5</th></tr>
+    <tr><td>&lt;basefont&gt;</td><td>Specifies a default color, size, and font for all text in a document
+    </td></tr>
+  </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Meta Tags')"></br>
+
+  &nbsp; &nbsp; &nbsp; <h4>HTML Programming </h4>&nbsp; &nbsp; &nbsp;
+    <table>
+   <tr><th>Tag</th><th>Description</th></tr>
+    <tr><td>&lt;script&gt;</td><td>Defines a client-side script</td></tr>
+    <tr><td>&lt;noscript&gt;</td><td>Defines an alternate content for users that do not support client-side scripts</td></tr>
+    <tr><td>&lt;embed&gt;</td><td>Defines a container for an external (non-HTML) application</td></tr>
+    <tr><td>&lt;object&gt;</td><td>Defines an embedded object</td></tr>
+    <tr><td>&lt;param&gt;</td><td>Defines a parameter for an object</td></tr>
+   <tr><th colspan="2">Not supported in HTML5</th></tr>
+    <tr><td>&lt;applet&gt;</td><td>Defines an embedded applet</td></tr>
+  </table>
+</br> &nbsp; &nbsp; &nbsp; <input type="submit" value="example"  class="tablinks" onclick="openCity(event,'HTML Multimedia')"></br>
+</div>
+
+<div id="HTML-Attributes" class="tabcontent">
+  &nbsp;<h1 style="padding: 30px;">HTML Attributes</h1>&nbsp;
+  <p>Elements can have attributes that provide additional information or modify their behavior. </p><br>
+  <strong>Example</strong><br><br><p style="background-color: black; color: white; padding: 20px;">&lt;h1 id=" main-heading" &gt; &nbsp;&nbsp;     &lt;!--  &lt;h1&gt; with id=" main-heading" attribute.-- &gt;</p>&nbsp;
+  <p>Common attributes include id (unique identifier), class(used for styling), src ( source for images), and href( hyperlink target).</p>&nbsp; &nbsp;
+  <h2 style="color: #1db3d8;">Global Attributes<h2>&nbsp;&nbsp;
+  &nbsp;<h4 style="color: #42a8d8;">accesskey </h4>&nbsp;  
+
+<p style="background-color: black; color: white; padding: 20px;"> &lt;a href="https://www.webpage.com/html/" accesskey="h"&gt;HTML&lt;/a&gt; </p>&nbsp;
+
+<p>The accesskey attribute specifies a shortcut key to activate/focus an element.<br>
+  <br>Note: The shortcut is varying in different browsers:<br><br>
+    Edge, IE, Chrome, Safari, Opera 15+: [ALT] + accesskey<br><br>
+    Opera prior version 15: [SHIFT] [ESC] + accesskey<br><br>
+    Firefox: [ALT] [SHIFT] + accesskey</p><br>
+
+    &nbsp;<h4 style="color: #42a8d8;">class </h4>&nbsp;  
+	<p>Specifies one or more class names for an element. </p>&nbsp;
+       <p> To specify multiple classes, separate the class names with a space, </p>&nbsp;
+        <br><strong>Example</strong><br><br>
+        <pre style="background-color: black; color: white; padding: 20px; font-size: larger;">
+          &lt;!-- Use the id attribute to style text with CSS--&gt;
+          &lt;head&gt;
+          &lt;style&gt;
+          .left_important &nbsp;{background-color: black;&nbsp; color: white; }
+          &lt;/style&gt;
+          &lt;/head&gt;
+          &lt;body&gt;
+        &lt;span class="left_important"&gt;
+          &lt;/body&gt;
+        </p></pre> &nbsp;
+         
+        <p>This allows you to combine several CSS classes for one HTML element.</p><br>
+      <b>Naming rules:</b></br>&nbsp;
+    <p>Must begin with a letter A-Z or a-z</p>
+<p>Can be followed by: letters (A-Za-z), digits (0-9), hyphens ("-"), and underscores ("_")</p>
+
+&nbsp;&nbsp;<h4  style="color: #42a8d8;">contenteditable</h4>&nbsp;  
+<p>The contenteditable attribute lets users edit Html elements directly on the page</p><br>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;">&lt;p contenteditable="true"&gt; Editable content   &lt;/p&gt;</p>
+
+  &nbsp;&nbsp;<h4  style="color: #42a8d8;">Data-*</h4>&nbsp;  
+  <p>Attributes store custom data within elements, aiding javaScript interaction.</p><br>&nbsp;
+  <p style="background-color: black; color: white; padding: 20px;">&lt;div data-user-id="123" data-username="josh"&gt; user profile  &lt;/div&gt;
+    <strong>Example</strong><br><br>
+<pre style=" margin-top: 19px; background-color: black; color: white; padding: 20px; font-size: larger;">
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;script&gt;
+function showDetails(car) {
+  let carOwer = car.getAttribute("data-car-ower");
+  alert("The " + car.innerHTML + " car owner  " + carOwer  + ".");
+  
+}
+&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;ul&gt;
+  &lt;li onclick="showDetails(this)" id="Hyundai Creta" data-car-ower="josh"&gt;Hyundai Creta&lt;/li&gt;
+  &lt;li onclick="showDetails(this)" id="Toyota Fortuner" data-car-ower="jyo"&gt;Toyota Fortuner&lt;/li&gt; 
+   
+&lt;/ul&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+&nbsp;<h4 style="color: #42a8d8;">dir </h4>&nbsp;  
+<p>Specifies the text direction for the content in an element</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;element dir="ltr|rtl|auto"&gt; </p>&nbsp;
+<br><strong>Example</strong><br>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;p dir="rtl"&gt;A paragraph with a right-to-left direction&lt;/p&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">draggable </h4>&nbsp;  <p>Specifies whether an element is draggable or not</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;element draggable="true|false|auto"&gt; </p>&nbsp;<br>
+<strong>Example</strong><br>&nbsp;
+<pre style="font-size: larger;  background-color: black; color: white; padding: 30px;">
+&lt;!DOCTYPE HTML&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+#div1 {
+width: 350px;
+height: 70px;
+padding: 10px;
+border: 1px solid #aaaaaa;
+}
+&lt;/style&gt;
+&lt;script&gt;
+function Drop(evn) {
+evn.preventDefault();
+}
+
+function dragg(evn) {
+evn.dataTransfer.setData("Text", evn.target.id);
+}
+
+function drp(evn) {
+let data = evn.dataTransfer.getData("Text");
+evn.target.appendChild(document.getElementById(data));
+evn.preventDefault();
+}
+&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div id="div1" ondrop="drp(event)" ondragover="Drop(event)"&gt;  &lt;/div&gt;
+&lt;br&gt;
+&lt;p id="drag1" draggable="true" ondragstart="dragg(event)"&gt;This is a draggable paragraph. Drag this element into the rectangle.  &lt;/p&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+&nbsp;<h4 style="color: #42a8d8;">enterkeyhint</h4>&nbsp;<p>Specifies the text of the enter-key on a virtual keybord</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;element enterkeyhint="done|enter|go|next|previous|search|send"&gt; </p>&nbsp;
+<br><strong>Example</strong><br><br><p style="background-color: black; color: white; padding: 20px;"> &lt;input type="text" enterkeyhint="go"&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">hidden </h4>&nbsp;  <p>Specifies that an element is not yet, or is no longer, relevant</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;p hidden&gt;This is a not visible paragraph&lt;/p&gt;  </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">id </h4>&nbsp;  <p>Specifies a unique id for an element</p> <br>
+<pre style="font-size: larger;  background-color: black; color: white; padding: 20px;"> 
+&lt;!-- Use the id attribute to style text with CSS:--&gt;
+&lt;style&gt;
+#myHeader {
+color: red;
+text-align: center;
+}
+&lt;/style&gt;
+&lt;p id="myHeader"&gt;This is a not visible paragraph&lt;/p&gt;  
+
+</pre>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">inert </h4>&nbsp;   <p>Specifies that the browser should ignore this section</p><br>
+<pre style="background-color: black; color: white; padding: 20px; font-size: larger;"> 
+&lt;!--The button, the link, and the input field above are disabled because of the inert attribute.--&gt;
+&lt;div inert&gt;
+&lt;button onclick="alert(40)">Click me &lt;/button&gt;
+&lt;/div&gt;
+</pre>
+&nbsp;<h4 style="color: #42a8d8;">inputmode </h4>&nbsp;  <p>Specifies the mode of a virtual keyboard</p><br>
+<p style="background-color: black; color: white; padding: 20px;"> &lt;element inputmode="decimal|email|none|numeric|search|tel|text|url"&gt; </p>&nbsp;
+<br><strong>Example</strong><br><br><p style="background-color: black; color: white; padding: 20px;margin-top: 20px;"> &lt;input type="text" inputmode="numeric"&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">lang </h4>&nbsp;  <p>Specifies the language of the element's content</p><br>
+<p style="background-color: black; color: white; padding: 20px;"> &lt;element lang="language_code"&gt; &nbsp;   &lt;!-- Specifies the language code for the element's content.--&gt;</p>
+<br><strong>Example</strong><br><br><p style="margin-top: 20px; background-color: black; color: white; padding: 20px;"> &lt;p lang="fr"&gt;Ceci est un paragraphe.&lt;/p&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">popover </h4>&nbsp;  
+<p>The popover attribute defines an element as a popover element, meaning that when it is invoked, it will be placed on top of the content, not interfere with the position of other HTML elements.</p>&nbsp;
+<p>A popover element will be invisible until it is invoked by another element. The other element must have a popovertarget attribute where the value refers to the popover element's id.</p>&nbsp;
+<pre style="background-color: black; color: white; padding: 20px; font-size: larger;"> &lt;h1 popover id="myheader"&gt;Hello &lt;/h1&gt; 
+&lt;button popovertarget="myheader"&gt;Click me!&lt;/button&gt; </pre>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">spellcheck </h4>&nbsp;  <p>Specifies whether the element is to have its spelling and grammar checked or not</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;p contenteditable="true" spellcheck="true"&gt;This is a paragraph.&lt;/p&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">style </h4>&nbsp;   <p>Specifies an inline CSS style for an element</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;h1 style="color:blue;text-align:center;"&gt;HTML&lt;/h1&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">tabindex</h4>&nbsp;  <p>Specifies the tabbing order of an element</p>&nbsp;
+<pre style="font-size: larger; background-color: black; color: white; padding: 20px;"> 
+&lt;a href="http://www.google.com/" tabindex="1"&gt;Google&lt;/a&gt; 
+&lt;a href="http://www.microsoft.com/" tabindex="2"&gt;Microsoft&lt;/a&gt;
+<p>&lt;script&gt;</p> 
+// At start, set focus on the first div
+document.getElementsByTagName('div')[3].focus();
+<p> &lt;/script&gt; </p></pre>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">title </h4>&nbsp; <p>Specifies extra information about an element</p>&nbsp;   
+<p style="background-color: black; color: white; padding: 20px;"> &lt;p title="World Health Organization"&gt;WHO&lt;/p&gt; </p>&nbsp;
+&nbsp;<h4 style="color: #42a8d8;">translate </h4>&nbsp;  <p>Specifies whether the content of an element should be translated or not</p>&nbsp;
+<p style="background-color: black; color: white; padding: 20px;"> &lt;element translate="yes|no"&gt; </p>&nbsp;
+
+</div>
+
+<div id="HTML-Head & Title" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Head & Title</h1>&nbsp;&nbsp;
+
+  <h4>Head element</h4>&nbsp;
+  <p>The &lt;head&gt; element is a container for metadata and is placed between the &lt;html&gt; tag and the &lt;body&gt; tag.</P>&nbsp;&nbsp;
+  <h5>HTML head element</h5>&nbsp;
+  <p>The HTML &lt;head&gt; element is a container for the following elements: &lt;meta&gt;, &lt;title&gt;, &lt;link&gt;, &lt;script&gt;, &lt;base&gt;, &lt;style&gt;  </p>
+  &nbsp;<h4>meta element</h4>&nbsp;
+  <p>The &lt;meta&gt; element is typically used to specify the character set, page description, keywords, author of the document, and viewport settings.</p>
+ &nbsp;<h4>title element</h4>&nbsp;
+  <p>The &lt;title&gt; element defines the title of the document. it is shown in the browser's title bar on in the page's tab.</p>
+  &nbsp;<h4>link element</h4>&nbsp;
+  <p>The &lt;link&gt; element define the relationship between the current document and external resources.</p>
+ &nbsp;<h4>script element</h4>&nbsp;
+ <p>The &lt;script&gt; element is used to define client side JavaScripts.</p>
+ &nbsp;<h4>base element</h4>&nbsp;
+<p>The &lt;base&gt; element specifies the base URL and /or target for all relative URLs in a page.</p>
+&nbsp;<h4>style element</h4>&nbsp;
+<p>The &lt;style&gt; element is used to define style information for a single HTML page.</p>&nbsp;
+&nbsp;<h4>Example</h4>&nbsp;&nbsp;
+<div style=" background-color: black; color:white; border:solid 1px black ; padding: 30px; padding-left: 50px; font-size: larger; width: 100pc;">
+<pre>
+&lt;!DOCTYPE html &gt;
+
+&lt;html&gt;
+
+&lt;head&gt;
+
+&lt;meta name="keywords" content="html"&gt;    <b style="color: #04AA6D;">&lt;!--the metadata will not be disciplayed on the page, but are used by browsers.--&gt;</b>
+
+&lt;link rel="stylesheet" href="mystyle.css"&gt;   <b style="color: #04AA6D;"> &lt;!-- here link tag is used to link to external style sheet named mystyle.css --&gt;</b>
+
+&lt;base href="https://www.google.com/"  target="-blank" &gt;  <b style="color: #04AA6D;">  &lt;!--link is directed to the targeted web page--&gt; </b>
+
+&lt;title&gt; web page title &lt;/title&gt;
+
+&lt;style&gt;
+p{
+   color:red;
+}
+
+&lt;/style&gt;
+
+&lt;script&gt;  <b style="color: #04AA6D;"> &lt;!--the following JavaScript writes "hello JavaScript" into an HTML element with id= "demo"--&gt;</b>
+
+function myFunction(){
+  document. getElementById("demo").innerHTML="Hello JavaScript";
+}
+
+&lt;/script&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;a href="tags/tags.html"&gt;html pags  &lt;/a&gt;
+
+&lt;p id= "demo"&gt;  &lt;/p&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+</pre>
+</div>
+
+</div>
+
+
+<div  id="HTML-Headings" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Headings</h1>
+  <h4> Headings</h4>&nbsp;
+  <p>The heading tags or used to display headings on the web page in various sizes.<br>These tags can be used for providing main and sub- heading to the web page.<br> HTML documents support 6 levels of headings &lt;h1&gt; to &lt;h6&gt;. 
+    <br>The size of the text within the &lt;h1&gt; tag is the largest and &lt;h6&gt; tag  is the smallest each of this heading always begins on a new line.</p>
+    &nbsp;<h4> Paragraphs</h4>&nbsp;
+<p>HTML &lt;p&gt; tag is used to create a paragraph, it does not matter how you kept the text inside the p tag it will always make the text in a simple form.
+</p>
+&nbsp;<h4>Line Breaks with Paragrapgh</h4>&nbsp;
+<p>HTML &lt;br&gt; tag is used to insert line breaks within a paragraph to control the text layout.</p>
+&nbsp;<h4>HTML Horizontal Rules</h4>&nbsp;
+<p>hr in HTML stands for "horizontal rule". It is a self-closing tag that is used to create a horizontal line in a webpage to visually separate content.</p>
+&nbsp;<p>The  &lt;hr&gt; and &lt;br&gt; tag doesn't require a closing tag. It's one of the self-closing tags in HTML.</p>
+
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;&nbsp;
+<div class="code" style="background-color: black;
+color:white;
+border:solid 1px black ;
+padding: 30px;
+padding-left: 100px;
+font-size: larger;">
+  <pre>
+
+&lt;!--This is a comment. Comments are not displayed in the browser--&gt;
+      
+&lt;!DOCTYPE html&gt;   &lt;!--HTML document--&gt;
+
+&lt;html&gt;    &lt;!--HTML element--&gt;
+
+&lt;head&gt;     &lt;!--HTML head and title--&gt; 
+
+  &lt;title>My First HTML&lt;/title&gt;
+  &lt;meta charset="UTF-8"&gt;
+
+&lt;/head&gt;
+&lt;body&gt;
+
+   &lt;!--HTML headings--&gt;    
+
+&lt;h1&gt;This is heading 1&lt;/h1&gt;
+&lt;h2&gt;This is heading 2&lt;/h2&gt;
+&lt;h3&gt;This is heading 3&lt;/h3&gt;
+&lt;h4&gt;This is heading 4&lt;/h4&gt;
+&lt;h5&gt;This is heading 5&lt;/h5&gt;
+&lt;h6&gt;This is heading 6&lt;/h6&gt;
+
+    &lt;!--HTML paragraphs--&gt;
+
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+
+&lt;p&gt;
+  This paragraph
+  contains a lot of lines
+  in the source code,
+  but the browser 
+  ignores it.
+&lt;/p&gt;
+
+  &lt;!--HTML paragraphs with br--&gt; 
+
+&lt;p&gt;This is &lt;/br&gt; a paragraph &lt;br/&gt; with line &lt;br&gt; breaks.&lt;/p&gt;
+       
+  &lt;!--HTML styles--&gt;  
+ 
+
+&lt;p&gt;I am normal&lt;/p&gt;
+&lt;p style="color:red;"&gt;I am red&lt;/p&gt;
+&lt;p style="color:blue;"&gt;I am blue&lt;/p&gt;
+&lt;p style="font-size:50px;"&gt;I am big&lt;/p&gt;
+  
+  &lt;!--HTML horizontal line--&gt; 
+
+&lt;hr&gt;  
+&lt;hr/&gt;  
+&lt;hr style="height:2px;background-color:red"&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+  
+</pre>
+</div>    
+
+&nbsp; <h4>output</h4>&nbsp;
+<div class="output" style="border:solid 2px black ;
+padding: 30px;
+margin-top: 50px;
+padding-left: 100px;">
+<!--This is a comment. Comments are not displayed in the browser-->
+     
+  
+<h1>This is heading 1</h1>
+<h2>This is heading 2</h2>
+<h3>This is heading 3</h3>
+<h4>This is heading 4</h4>
+<h5>This is heading 5</h5>
+<h6>This is heading 6</h6>
+             
+
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+<p>This is a paragraph.</p>
+
+<p>
+  This paragraph
+  contains a lot of lines
+  in the source code,
+  but the browser 
+  ignores it.
+</p>
+        
+<p>This is<br>a paragraph<br/>with line</br> breaks.</p>
+       
+<p>I am normal</p>
+<p style="color:red;">I am red</p>
+<p style="color:blue;">I am blue</p>
+<p style="font-size:50px;">I am big</p>
+  
+<hr>
+<hr/>
+<hr style="height:2px;background-color:red">
+</div>
+</div>
+<div  id="HTML-Formatting" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Text Formatting</h1>&nbsp;
+<p>If you use a word processor, you must be familiar with the ability to make text bold, italicized, or underlined.</p>&nbsp;&nbsp;
+<h4>Abbr text</h4>&nbsp;
+<p>The &lt;abbr&gt; tag displays the full meaning of the abbreviated word when the user hover on the abbreviated word.</p>&nbsp;
+&nbsp;<h4>Address text</h4>&nbsp;
+<p>This tag defines the contact info for the author/ owner of a document or an article.</p>&nbsp;
+&nbsp;<h4>Bold text & Strong text</h4>&nbsp;
+<p>Anything that appears within &lt;b&gt;..... &lt;/b&gt; element, is displayed</p>&nbsp;
+<p>To bold text, use the &lt;strong&gt; or &lt;b&gt; tags</p>&nbsp;
+<p>&lt;strong&gt; is used to indicate that the text is fundamentally or semantically important to the surrounding text</p>&nbsp;
+<p>&lt;b&gt; indicates no such importance and simply represents text that should be bolded.</p>&nbsp;
+&nbsp;<h4>Bdi text</h4>&nbsp;
+<p>BDI stands for Bi-Directional Isolation.
+<br><br>The &lt;bdi&gt; tag isolates a part of text that might be formatted in a different direction from other text outside it.<br><br>
+  This element is useful when embedding user-generated content with an unknown text direction.</p>&nbsp;
+&nbsp;<h4>bdo text</h4>&nbsp;
+<p>BDO stands for Bi-Directional Override.<br/></br>
+The &lt;bdo&gt; tag is used to override the current text direction. </p>&nbsp;
+&nbsp;<h4>blockquote text</h4>&nbsp;
+<p>Browsers usually indent &lt;blockquote &gt;elements</p>&nbsp;
+&nbsp;<h4>cite text & em text  & i text & var text</h4>&nbsp;
+<p>The cite tag defines the title of a creative work (e.g. a book, a poem, a song, a movie, a painting, a sculpture, etc.).<br><br>
+Note: A person's name is not the title of a work.<br><br>
+The text in the &lt;cite&gt; element usually renders in italic.</p>&nbsp;
+  <p>The HTML &lt;em&gt; element defines emphasized text. The content inside is typically displayed in italic.</p>&nbsp;
+<p> Anything that appears within &lt;i&gt;..... &lt;/i&gt; element, is displayed in italicized</p>&nbsp;
+<p>The &lt;var&gt; tag is used to defines a variable in programming or in a mathematical expression. The content inside is typically displayed in italic.</p>&nbsp;
+&nbsp;<h4>code & samp  & kbd  & pre text</h4>&nbsp;
+<p>The &lt;code&gt; tag is used to define a piece of computer code. The content inside is displayed in the browser's default monospace font.</p>&nbsp;
+<p>The &lt;samp&gt; tag is used to define sample output from a computer program. The content inside is displayed in the browser's default monospace font.</p>&nbsp;
+<p>The &lt;kbd&gt; tag is used to define keyboard input. The content inside is displayed in the browser's default monospace font.</p>&nbsp;
+<p>The &lt;pre&gt; tag defines preformatted text. <br>
+Text in a &lt;pre&gt;  element is displayed in a fixed-width font, and the text preserves both spaces and line breaks. The text will be displayed exactly as written in the HTML source code.</p>&nbsp;
+&nbsp;<h4>dfn text</h4>&nbsp;
+<p>The &lt;dfn&gt; tag stands for the "definition element", and it specifies a term that is going to be defined within the content.</p>&nbsp;
+&nbsp;<h4>del text & s text  </h4>&nbsp;
+<p>Anything that appears within &lt;del&gt;..... &lt;/del&gt; element, is displayed as deleted text.</p>&nbsp;
+<p>The &lt;s&gt; tag Which is similar to the line-through value of text-decoration CSS property.</p>&nbsp;
+&nbsp;<h4>ins text & u text</h4>&nbsp;
+<p>Anything that appears within &lt;u&gt;..... &lt;/u&gt; element, is displayed with underline.</p>&nbsp;
+&nbsp;<h4> mark text</h4>&nbsp;
+<p>The &lt;mark&gt; tag applies a bright a yellowish background color to its content,this is also highlight a search result on web page.</p>&nbsp;
+&nbsp;<h4>meter text</h4>&nbsp;
+<p>The &lt;meter&gt; tag is used to define a scale for measuring in a specific range and can also handle fractional values.</p>&nbsp;
+&nbsp;<h4>progress text</h4>&nbsp;
+<p>The HTML &lt;progress&gt;  tag is used to show how for work has progressed.</p>&nbsp;
+&nbsp;<h4>q text</h4>&nbsp;
+<p>Browsers by default will generally surround text within the  &lt;q&gt; tag with quotations marks.</p>&nbsp;
+&nbsp;<h4>rp & rt & ruby text</h4>&nbsp;
+<p>The &lt;ruby&gt;tag represent small annotations that are rendered above, below, or next to base text.</p>&nbsp;
+&nbsp;<h4>sub text</h4>&nbsp;
+<p>The HTML &lt;sub&gt; element defines subscript text. Subscript text appears half a character below the normal line, and is sometimes rendered in a smaller font.<br> Subscript text can be used for chemical formulas, like H2O:</p>&nbsp;
+&nbsp;<h4>sup text</h4>&nbsp;
+<p>The HTML &lt;sup&gt; element defines superscript text. Superscript text appears half a character above the normal line, and is sometimes rendered in a smaller font.<br> Superscript text can be used for footnotes, like WWW[1]:</p>&nbsp;
+&nbsp;<h4>small text</h4>&nbsp;
+<p>The HTML &lt;small&gt; element defines smaller text</p>&nbsp;
+&nbsp;<h4>time text</h4>&nbsp;
+<p>The &lt;time&gt; tag defines a specific time</p>&nbsp;
+<p> use attribute is datetime</p>&nbsp;
+&nbsp;<h4>template text</h4>&nbsp;
+<p>Use &lt;template&gt; to hold some content that will be hidden when the page loads. Use JavaScript to display it</p>&nbsp;
+&nbsp;<h4>wbr text</h4>&nbsp;
+<p>The &lt;wbr&gt; (Word Break Opportunity) tag specifies where in a text it would be ok to add a line-break.</p>&nbsp;
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+  <pre>
+    &lt;!DOCTYPE html&gt;  
+    
+    &lt;html&gt;    
+    
+    &lt;head&gt;     
+      &lt;title>My First HTML&lt;/title&gt;
+    &lt;/head&gt;
+
+    &lt;body&gt;
+     
+    &lt;p&gt;I like to write  &lt;abbr title="Hypertext Markup Language"&gt;HTML &lt;abbr&gt;!<b style="color: green;"> &lt;!--Abbr text--&gt;</b>
+    
+    &lt;address>     <b style="color: green;"> &lt;!--Address text--&gt; </b>
+          Written by Jyo.&lt;br> 
+          Visit us at:&lt;br>
+          Example.com&lt;br>
+          India
+          &lt;/address>&nbsp;
+
+    &lt;p>This text is &lt;b>bold&lt;/b>&lt;/p>      <b style="color: green;"> &lt;!--b, strong text--&gt; </b>
+    &lt;p>This text is&lt;strong> important!&lt;/strong>&lt;/p>
+
+    &lt;p>User &lt;bdi>jdoe&lt;/bdi>: 80 points&lt;/p>&nbsp;  <b style="color: green;"> &lt;!--bdi text--&gt; </b>
+    
+    &lt;p>&lt;bdo dir="rtl">This paragraph will go right-to-left.&lt;/bdo>&lt;/p> &nbsp; <b style="color: green;"> &lt;!--dir text--&gt; </b>
+    
+    &lt;blockquote>     <b style="color: green;"> &lt;!--blockquote text--&gt; </b>
+        Once upon a time, there lived a caterpillar in a dense forest. 
+        The caterpillar was named Kyan.The caterpillar loved his shoes but there was one little problem, the caterpillar had many legs.
+    &lt;/blockquote>
+
+    &lt;p>This text is&lt;i> italic&lt;/i>&lt;/p> <b style="color: green;"> &lt;!--i, cite, em, var text--&gt; </b>
+    &lt;p>&lt;cite>The Scream&lt;/cite> by &lt;em>Edward Munch&lt;/em>. Painted &lt;var>in 1893.&lt;/var>&lt;/p>&nbsp;
+
+    &lt;p>The CSS &lt;code>background-color&lt;/code> property defines the background color of an element.&lt;/p>&nbsp;
+    &lt;pre>                                <b style="color: green;"> &lt;!--code, pre, samp, kbd text--&gt; </b>
+        Once upon a time,
+         there lived
+          a caterpillar
+           in a dense forest. 
+    &lt;/pre>
+    &lt;p>&lt;samp>File not found.&lt;/samp>Press F1 to continue&lt;/p>&nbsp;
+    &lt;p>press &lt;kbd>cmd&lt;/kbd>+ &lt;var>p&lt;/var>&lt;/p>&nbsp;
+
+    &lt;p>&lt;dfn >HTML&lt;/dfn> is the standard markup language for creating web pages.&lt;/p>&nbsp;  <b style="color: green;"> &lt;!--dfn text--&gt; </b>
+                                                             <b style="color: green;"> &lt;!--s, del text--&gt; </b>
+    &lt;p>FirstName &lt;s>surya &lt;/s> LastName &lt;del>karthik&lt;/del> surname amti&lt;/p> &nbsp;
+                                                   <b style="color: green;"> &lt;!--del,ins  text--&gt; </b>
+ &lt;p>My favorite color are &lt;u>blue&lt;/u> & &lt;ins>red&lt;/ins&lt;/p>
+
+    &lt;p>FirstName &lt;mark>surya &lt;/mark> LastName karthik &lt;/p>&nbsp;&nbsp;  <b style="color: green;"> &lt;!--mark text--&gt; </b>
+    
+    &lt;meter id="disk_d" value="0.2">60% &lt;/meter>   <b style="color: green;"> &lt;!--meter  text--&gt; </b>
+
+    &lt;progress id="file" value="32" max="100"> 32%  &lt;/progress>   <b style="color: green;"> &lt;!--progress  text--&gt; </b>
+
+    &lt;p>FirstName &lt;q>surya &lt;/q> Email &lt;q>ksr34@gmail.com&lt;/q>&lt;/p> <b style="color: green;"> &lt;!--q text--&gt; </b>
+    
+    &lt;ruby>karthik, &lt;rt> FirstName &lt;/rt> &lt;/ruby> <b style="color: green;"> &lt;!--rt, ruby,  text--&gt; </b>
+    &lt;ruby>surya, &lt;rt> LastName &lt;/rt> &lt;/ruby> 
+    &lt;ruby>roy34@gmail.com, &lt;rt> Email &lt;/rt> &lt;/ruby>&nbsp;
+                                                       <b style="color: green;"> &lt;!--sub, sup,  text--&gt; </b>
+    &lt;p>This is&lt;sub> subscript&lt;/sub> and &lt;sup>superscript&lt;/sup>&lt;/p> &nbsp;
+    
+    &lt;p>this is  &lt;small>small &lt;/small>text &lt;/p>&nbsp;<b style="color: green;"> &lt;!--small  text--&gt; </b>
+                                                             
+    &lt;p>Open from &lt;time>10:00&lt;/time> to &lt;time>21:00&lt;/time> every weekday.&lt;/p>&nbsp; <b style="color: green;"> &lt;!--time  text--&gt; </b>
+                        <b style="color: green;"> &lt;!--wbr  text--&gt; </b>
+    &lt;p> Once upon a time, there lived a caterpillar in a dense forest. The caterpillar was named Kyan.The caterpillar loved&lt;wbr> his shoes but there was one little problem,&lt;wbr> the caterpillar had many legs.</p>
+    &lt;template>                         <b style="color: green;"> &lt;!--template  text--&gt; </b>
+      &lt;h2>Flower&lt;/h2>
+    &lt;/template>
+      &lt;button onclick="showContent()">Show hidden content&lt;/button>
+      &lt;script>
+      function showContent() {
+        let temp = document.getElementsByTagName("template")[0];
+        let clon = temp.content.cloneNode(true);
+        document.body.appendChild(clon);
+      }
+      &lt;/script>
+    </pre>
+</div>
+<div style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+  <p>I like to write <abbr title="Hypertext Markup Language">HTML</abbr>!</p>
+  <br>
+  <address>
+    Written by Jyo<br> 
+    Visit us at:<br>
+    Example.com<br>
+    India
+    </address>&nbsp;
+<p>This text is <b>bold</b></p>
+<p>This text is<strong> important!</strong></p>
+<p>User <bdi>jdoe</bdi>: 80 points</p>&nbsp;
+<p><bdo dir="rtl">This paragraph will go right-to-left.</bdo></p> &nbsp;
+<blockquote>
+  Once upon a time, there lived a caterpillar in a dense forest. The caterpillar was named Kyan.The caterpillar loved his shoes but there was one little problem, the caterpillar had many legs.
+</blockquote>&nbsp;
+<p>This text is<i> italic</i></p>
+<p><cite>The Scream</cite> by <em>Edward Munch</em>. Painted <var>in 1893.</var></p>&nbsp;
+<p>The CSS <code>background-color</code> property defines the background color of an element.</p>&nbsp;
+<pre>
+  Once upon a time,
+   there lived
+    a caterpillar
+     in a dense forest. 
+</pre>
+<p><samp>File not found.</samp>Press F1 to continue</p>&nbsp;
+<p>press <kbd>cmd</kbd>+ <var>p</var></p>&nbsp;
+<p><dfn>HTML</dfn> is the standard markup language for creating web pages.</p>&nbsp;
+<p>FirstName <s>surya </s> LastName <del>karthik</del> surname amti</p> &nbsp;
+<p>My favorite color are <u>blue</u> <ins>red</ins>!</p>&nbsp;
+<p>FirstName <mark>surya </mark> LastName karthik </p>&nbsp;
+<meter id="disk_d" value="0.2">60%</meter><br>
+<progress id="file" value="32" max="100"> 32% </progress><br>
+<p>FirstName <q>surya </q> Email <q>ksr34@gmail.com</q></p>
+<ruby>karthik, <rt> FirstName </rt> </ruby>>
+<ruby>surya, <rt> LastName </rt> </ruby> 
+<ruby>roy34@gmail.com, <rt> Email </rt> </ruby>&nbsp;
+<p>This is<sub> subscript</sub> and <sup>superscript</sup></p> &nbsp;
+<p>this is <small>small</small>text</p>&nbsp;
+<p>Open from <time>10:00</time> to <time>21:00</time> every weekday.</p>&nbsp;
+<p> Once upon a time, there lived a caterpillar in a dense forest.caterpillar was named Kyan.The caterpillar loved<wbr> his shoes but there was one little problem,<wbr> the caterpillar had many legs.</p>
+<br><template>
+  <h2>Flower</h2>
+</template>
+<button onclick="showContent()">Show hidden content</button>
+<script>
+function showContent() {
+  let temp = document.getElementsByTagName("template")[0];
+  let clon = temp.content.cloneNode(true);
+  document.body.appendChild(clon);
+}
+</script>
+</div>
+</div>
+
+<div  id="HTML-Tables" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Tables</h1>&nbsp;
+  <p>Tables is HTML pages allow you to organize information in a row and column format. For example, you might want to display your courses and their corresponding grades in tabular form on your resume. The horizontal and vertical lines are called table or dividers. Using HTML tables, We could this information in a similar fashion in your online resume.</p>
+  &nbsp;&nbsp;<h4>Table tag</h4>&nbsp;
+<p>In HTML, the beginning of a table is marked by the &lt;table> tag and the end is marked by the &lt;/table>.</p>
+&nbsp;&nbsp;<h4>Caption tag</h4>&nbsp;
+<p>The caption for the table must be given with the  &lt;caption> tag. The corresponding ending tag is &lt;/caption></p>
+&nbsp;&nbsp;<h4>Th tag</h4>&nbsp;
+<p> The table heading in each column must be given with a &lt;th> tag.</p>
+&nbsp;&nbsp;<h4>Tr tag</h4>&nbsp;
+<p>The heading row is also of the table Each row of the table must be given with the &lt;tr> tag.</p>
+&nbsp;&nbsp;<h4>Td tag</h4>&nbsp;
+<p>The entrIes in the other rows are  called table data, and entered with the &lt;td> tag.</p>
+&nbsp;&nbsp;<h4>Thead, Tbody, Tfoot tags</h4>&nbsp;
+<p>The &lt;thead>, &lt;tbody>, and &lt;tfoot> elements will not affect the layout of the table by default. However, you can use CSS to style these elements</p>
+&nbsp;&nbsp;<h4> colgroup, col tags</h4>&nbsp;
+<p>The  &lt;colgroup> tag is useful for applying styles to entire columns, instead of repeating the styles for each cell, for each row.</p>
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+  <pre>
+    &lt;!DOCTYPE html>
+    &lt;html>
+    &lt;head>
+    &lt;style>
+    table, th, td {
+      border: 1px solid black;
+    }
+    thead {color: green;}
+    tbody {color: blue;}
+    tfoot {color: red;}
+    &lt;/style>
+    &lt;/head>
+    &lt;body>
+    &lt;table>
+    &lt;caption style="text-align:center">my table &lt;/caption>
+      &lt;colgroup>
+        &lt;col span="2" style="background-color:pink">
+        &lt;col style="background-color:yellow">
+      &lt;/colgroup>
+      &lt;thead>
+      &lt;tr>
+        &lt;th>ISBN&lt;/th>
+        &lt;th>Title&lt;/th>
+        &lt;th>Price&lt;/th>
+      &lt;/tr>
+        &lt;/thead>
+          &lt;tbody>
+      &lt;tr>
+        &lt;td>3479&lt;/td>
+        &lt;td>HTML&lt;/td>
+        &lt;td>$63&lt;/td>
+      &lt;/tr>
+      &lt;/thead>
+      &lt;tfoot> 
+      &lt;tr>
+        &lt;td>5207&lt;/td>
+        &lt;td>CSS&lt;/td>
+        &lt;td>$69&lt;/td>
+      &lt;/tr>
+        &lt;/tfoot>
+    &lt;/table>
+    
+    &lt;/body>
+    &lt;/html>
+    
+  </pre></div>
+  &nbsp; <h4>output</h4>&nbsp;
+<div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+
+  <!DOCTYPE html>
+<html>
+<head>
+<style>
+    table, th, td {
+      border: 1px solid black;
+    }
+    thead {color: green;}
+    tbody {color: blue;}
+    tfoot {color: red;}
+    </style>
+    <table>
+      <caption style="text-align:center">my table</caption>
+      <colgroup>
+        <col span="2" style="background-color:pink">
+        <col style="background-color:yellow">
+      </colgroup>
+      <thead>
+      <tr>
+        <th>ISBN</th>
+        <th>Title</th>
+        <th>Price</th>
+      </tr>
+       </thead> 
+       <tbody>
+      <tr>
+        <td>3479</td>
+        <td>HTML</td>
+        <td>$63</td>
+      </tr>
+    </tbody> 
+    <tfoot>
+      <tr>
+        <td>5207</td>
+        <td>CSS</td>
+        <td>$69</td>
+      </tr>
+       </tfoot>
+    </table>
+</div>
+</div>
+<div  id="HTML-Images" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Images</h1>&nbsp;
+  <p>Image are the important aspects of the web page development for effective designing of web page.</P><br>
+  <P> The images should be used be used in all web designing app location.</P><br>
+  <P>In general experienced, images are very important web suffers of an switch Images loading by default on the web browser.</P><br>
+  <P>If it takes Large time to downloading the images when the people  may never see.</p><br>
+  <p>Images is the non container tag which contains  various attributes, thers are:</p><br>
+      <b>Src</b></br><br>
+    <p> The most important attribute of image tag is src.</p><br>
+  <p> src is used to specify the image to be displayed through the URL (uniform research located) <br><br> The most common type of images are</p><br>
+<p>Jpeg --Joint photographic expert group(.jpg, .jpeg, .jfif, .pjpeg, .pjp)</p><br>
+<p>Gif --graphical interchanges format(.gif)</p><br>
+<p>Png --Portable network graphics(.png)</p><br>
+<p>APNG --Animated Portable Network Graphics(.apng)</p><br>
+<p>ICO --Microsoft Icon(.ico, .cur).</p><br>
+<p>SVG	--Scalable Vector Graphics(svg).</p><br>
+
+<b>Height and Weight</b></br><br>
+<p>Height and Weight of the image can be specified using this attributes.often height and weight of an image are measured in terms of pixels.</p>
+
+<br><b>Alt</b></br><br>
+<p>Alt stands for alternative.</p><br>
+ <p>The value of alt is text that describes the image in a word.</p><br>
+ <p>When the user mouse over an image the text in all attribute to display the form.</p><br>
+ <p>The alt attribute is used to find  who are using the text based Browser</p><br>
+ <br><h3>Map tag</h3><br><br>
+ <p>An image map lets you link different web pages with a single image. It is a represented with the &lt;map> tag.</p>
+ <br><h3>aside tag</h3><br><br>
+  <p>&lt;aside> represents content that is tangentially related to the content around. It often used for sidebars or pull quotes.</p>
+  <br><h3>Usermap</h3><br><br>
+  <p> The image is inserted using the &lt;img> tag. The only difference from other images is that you must add a usemap attribute<br><br>
+    The usemap value starts with a hash tag # followed by the name of the image map, and is used to create a relationship between the image and the image map.</p>
+    <br><h3>shape</h3><br><br>
+    <p>rect - defines a rectangular region</p><br>
+   <p>circle - defines a circular region</p> <br>
+  <p>  poly - defines a polygonal region</p> <br>
+<p>default - defines the entire region</p> <br>
+<br><h3>picture tag</h3> <br><br>
+  <p>The  &lt;picture> tag is used to provide multiplies sources of an image and let the browser select the most appropriate source based  device's capabilities. It is commonly used for responsive images and art direction.</p>
+  <br><h3>Canava tag</h3> <br><br>
+  <p>Using a scripting language such as JavaScript, the “canvas” element serves as a container for drawing visuals on web pages. It enables the rendering of bitmap pictures and 2D shapes in a dynamic and scriptable manner. In canvas, there are numerous ways to draw pathways, boxes, circles, text, and add images.</p><br>
+  <br><h3>svg tag</h3> <br><br>
+<p>SVG stands for Scalable Vector Graphics<br><br>
+SVG is used to define vector-based graphics for the Web<br><br>
+SVG defines graphics in XML format<br><br>
+Each element and attribute in SVG files can be animated<br><br>
+SVG is a W3C recommendation<br><br>
+SVG integrates with other standards, such as CSS, DOM, XSL and JavaScript<br><br>
+SVG has several methods for drawing paths, rectangles, circles, polygons, text, and much more.</p><br>
+  <br><h3>figure and figute caption tag</h3> <br><br>
+  <p>The &lt;figure> tag identifies self-contained content related to the main content. It adds self-contained content like photos, diagrams, illustrations, etc. The figure, its caption, and its contents are referenced as a single unit from the main flow of the document. The &lt;figure> tag has two elements img src and figcaption. Img src is used for adding image sources in a document, while figcaption sets the caption of an image.</p><br>
+  <p> &lt;figure caption> caption for the  &lt;figure> element.</p><br>
+  &nbsp;&nbsp;<h4>Example</h4>&nbsp;
+  <div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+    <pre>
+      &lt;img src="pic_trulli.jpg" alt="Italian Trulli">
+
+      &lt;img src="workplace.jpg" alt="Workplace" usemap="#workmap">
+
+&lt;map name="workmap">
+   &lt;area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">
+   &lt;area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">
+   &lt;area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">
+&lt;/map>
+
+&lt;picture>
+  &lt;source media="(min-width: 650px)" srcset="img_food.jpg">
+  &lt;source media="(min-width: 465px)" srcset="img_car.jpg">
+  &lt;img src="img_girl.jpg" style="width:auto;">
+&lt;/picture>
+
+&lt;canvas id="myCanvas" width="200" height="100" style="border:1px solid #000000;">&lt;/canvas>
+
+  &lt;svg width="100" height="100">
+  &lt;circle cx="50" cy="50" r="40" stroke="green" stroke-width="4" fill="yellow" />
+  &lt;/svg>
+   
+
+&lt;figure>
+   &lt;img src="pic_trulli.jpg" alt="Trulli" style="width:100%">
+   &lt;figcaption>Fig.1 - Trulli, Puglia, Italy.&lt;/figcaption>
+&lt;/figure>
+</pre>
+</div>
+</div>
+<div  id="HTML-Multimedia" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Multimedia</h1>&nbsp;
+  <p>HTML supports a variety of media formats for sound, music, videos, movies, and animations. The different formats supported by HTML are: </p><br>
+<p> Images: jpg, jpeg, png, gif, svg, apng, BMP ico</p><br>
+<p> Audio: RealAudio, WMA, MIDI, AAC, WAV, MP3, MP4</p><br>
+<p>Video: MPEG, AVI, QuickTime, RealVideo, WMV, Flash, WebM, and MP4</p><br><br>
+  <h3>Audio and Video tag</h3> <br>
+  <p>The audio and video elements are used to embed audio on video fileS, respectively into an HTML document.</p><br><br>
+  <h3>controls attribute, source tag</h3> <br>
+  <p>The controls attribute adds audio controls, like play, pause, and volume.</p><br>
+<p>The &lt;source> element allows you to specify alternative audio files which the browser may choose from. The browser will use the first recognized format.</p><br><br>
+  <h3>&lt;iframe> tag</h3> <br>
+  <p>The &lt;iframe> tag specifies an inline frame. It is used to display a web page within a web page (to embed another document within the current HTML document).</p><br> 
+  <p>The src attribute is used to specify the URL of the document that occupies the iframe.</p><br><br>
+  <h3>Embed tag</h3> <br>
+  <p>the &lt;embed> element does not have a closing tag. It can not contain alternative text.</p><br><br>
+  <h3>param tag & object tag</h3> <br>
+  <p>The &lt;param> tag is used to define parameters for an &lt;object> element.</p><br><br>
+  &nbsp;&nbsp;<h4>Example</h4>&nbsp;
+  <div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+    <pre>     
+&lt;!DOCTYPE html>
+&lt;html>
+&lt;head>
+&lt;/head>
+&lt;body>
+
+&lt;video width="320" height="240" controls>
+  &lt;source src="movie.mp4" type="video/mp4">
+  &lt;source src="movie.ogg" type="video/ogg">
+
+&lt;/video>
+
+&lt;audio controls>
+  &lt;source src="horse.ogg" type="audio/ogg">
+  &lt;source src="horse.mp3" type="audio/mpeg">
+
+&lt;/audio>
+
+&lt;iframe src="URL"&lt;/iframe>
+
+&lt;object width="100%" height="500px" data="snippet.html">&lt;/object>
+
+&lt;embed width="100%" height="500px" src="snippet.html">
+
+&lt;object data="horse.wav">
+   &lt;param name="autoplay" value="true">
+&lt;/object>
+
+&lt;/body>
+&lt;/html>
+
+</pre></div>
+</div>
+
+  <div  id="HTML-Links" class="tabcontent">
+    <h1 style="padding: 40px;">HTML Links</h1>&nbsp;
+    <h3>a tag</h3>  <br>
+    <p>The &lt;a> tag is used to create hyperlinks, allowing user to navigate between web pages or to different sections within the same page.</p>
+    <br><br><h3> href attribute</h3><br>
+    <p>The href attribute specifies the URL of the linked resource.</p>
+    <br><br><h3>target attribute</h3><br>
+    <p>The target attribute specifies where to open the linked resources, such as in a new browser  Windows or tab</p>
+   <b>The target attribute can have one of the following values</b> <br><br>
+  <p>_self - Default. Opens the document in the same window/tab as it was clicked</p><br>
+  <p>_blank - Opens the document in a new window or tab</p><br>
+  <p> _parent - Opens the document in the parent frame</p><br>
+  <p>_top - Opens the document in the full body of the window</p><br>
+  <br><br><h3>title & id attribute</h3><br>
+  <p>Title gives information about the title.</p><br>
+  <p> Id to create bookmark in the page that can be used as value in  href attribute.</p><br>
+  <br><br><h2>HTML Link Colors</h2><br><br>
+  <p>An HTML link is displayed in a different color depending on whether it has been visited, is unvisited, or is active.</p><br>
+  <br><br><h2>Link tag</h2><br><br>
+  <p>The &lt;link> tag defines the relationship between the current document and an external resource.</p><br>
+  <p>The &lt;link> element is an empty element, it contains attributes only<p><br>
+    <p>following attributes--(crossorigin, href, media, hreflang, rel, referrerpolicy, sizes, title, type)</p><br>
+    <br><br><h2>nav tag</h2><br><br>
+    <p>The &lt;nav> tag defines a set of navigation links.</p><br>
+  &nbsp;&nbsp;<h4>Example</h4>&nbsp;
+  <div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+   <pre>
+    &lt;!DOCTYPE html>
+    &lt;html>
+    &lt;head>
+    &lt;link rel="stylesheet" href="styles.css">
+    &lt;/head>
+    &lt;body>
+    &lt;nav>
+      &lt;a href="/html/">HTML  &lt;/a> 
+      &lt;a href="/css/">CSS  &lt;/a> 
+      &lt;a href="/js/">JavaScript  &lt;/a> 
+      &lt;a href="/python/">Python  &lt;/a>
+    &lt;/nav>
+  
+    &lt;p>&lt;a href="#C4">Jump to Chapter 4&lt;/a>&lt;/p>
+    &lt;p>&lt;a href="#C10">Jump to Chapter 10&lt;/a>&lt;/p>
+    
+    &lt;h2>Chapter 1&lt;/h2>
+    &lt;p>Use the id attribute (id="value") to define bookmarks in a page
+    Use the href attribute (href="#value") to link to the bookmar&lt;/p>
+    &lt;h2>Chapter 2&lt;/h2>
+    &lt;p>Bookmarks can be useful if a web page is very long.
+    
+    To create a bookmark - first create the bookmark, then add a link to it.
+    
+    When the link is clicked, the page will scroll down or up to the location with the bookmark&lt;/p>
+    &lt;h2>Chapter 3&lt;/h2>
+    &lt;p>Bookmarks can be useful if a web page is very long.
+    
+    To create a bookmark - first create the bookmark, then add a link to it.
+    
+    When the link is clicked, the page will scroll down or up to the location with the bookmark&lt;/p>
+    
+    &lt;h2 id="C4">Chapter 4&lt;/h2>
+    &lt;p>This chapter explains ba bla bla&lt;/p>
+    
+    
+    &lt;a href="html_images.asp" target="_blank">HTML Images&lt;/a> 
+    
+    &lt;/body>
+    &lt;/html>
+   </pre>
+  </div>
+  &nbsp;&nbsp;<h4>styles.css</h4>&nbsp;
+  <div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+   <pre>
+    a:link {
+      color: green;
+      background-color: transparent;
+      text-decoration: none;
+    }
+    a:visited {
+      color: pink;
+      background-color: transparent;
+      text-decoration: none;
+    }
+    a:hover {
+      color: red;
+      background-color: transparent;
+      text-decoration: underline;
+    }
+    a:active {
+      color: yellow;
+      background-color: transparent;
+      text-decoration: underline;
+    }
+  
+  
+   </pre></div>
+  <div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+    <style>
+      a:link {
+        color: rgb(16, 17, 17);
+        background-color: transparent;
+        text-decoration: none;
+      }
+      a:visited {
+        color: rgb(22, 21, 21);
+        background-color: transparent;
+        text-decoration: none;
+        
+      }
+      a:hover {
+        color: red;
+        background-color: transparent;
+        text-decoration: underline;
+      }
+      a:active {
+        color: yellow;
+        background-color: transparent;
+        text-decoration: underline;
+      }
+      </style>
+      </head>
+      <body>
+        <nav>
+          <a href="/html/">HTML</a> |
+          <a href="/css/">CSS</a> |
+          <a href="/js/">JavaScript</a> |
+          <a href="/python/">Python</a>
+          </nav><br><br><br>
+      <p><a href="#C4">Jump to Chapter 4</a></p><br>
+      <p><a href="#C10">Jump to Chapter 10</a></p><br>
+      
+      <h2>Chapter 1</h2><br>
+      <p>Use the id attribute (id="value") to define bookmarks in a page
+      Use the href attribute (href="#value") to link to the bookmar</p><br>
+      <h2>Chapter 2</h2><br>
+      <p>Bookmarks can be useful if a web page is very long.<br>
+      To create a bookmark - first create the bookmark, then add a link to it.<br>
+      When the link is clicked, the page will scroll down or up to the location with the bookmark</p><br>
+      <h2>Chapter 3</h2><br>
+      <p>Bookmarks can be useful if a web page is very long.
+      To create a bookmark - first create the bookmark, then add a link to it.
+      When the link is clicked, the page will scroll down or up to the location with the bookmark</p><br>
+      <h2 id="C4">Chapter 4</h2><br>
+      <p>This chapter explains ba bla bla</p><br>
+      <a href="https://www.w3schools.com/html/html_images.asp" target="_blank" rel="noopener noreferrer">HTML Images</a> 
+    </body>
+  </div>
+</div>
+
+<div  id="HTML-Lists" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Lists</h1>&nbsp;
+  <p>List of time items we can assange in a specific manner is called list. A group of data items displayed in a specific order is called list.
+    &nbsp;<br> <br>Type of lists: <br>
+     There or basically three type of list there are <br><br>
+    <b>1. Order list </b> <br><br>
+    <p> order list is one of the container tag.<br>
+      In the order list, List of items we can represent a specified type. <br>
+      The type attribute of the &lt;ol> tag.(Capital alphabets'A',Small alphabets'a',Large roman numerals'I',Small roman numberals'i',numbers'1')
+    </p>&nbsp;<br>
+   <b> 2.Unorder list </b><br><br>
+    <p>An unordered list starts with the  &lt;ul> tag. Each list item starts with the  &lt;li> tag.</p>
+    <p> The type attribute of the &lt;ul> tag(disc(bullet (default)),circle,square,)</p>&nbsp;<br>
+   <b> 3.Definition list </b></br><br>
+    It is a container tag with in this definition list. We can represent  definition term. <br>
+ &lt;dt> and data definition &lt;dd>  element.<br>
+ definition terms and data definitions are non container tag</p>&nbsp;&nbsp;
+ &nbsp;&nbsp;<h4>Example</h4>&nbsp;
+ <div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+  <pre>
+    &lt;!DOCTYPE html>
+    &lt;html>
+    &lt;body>
+          &lt;h5>A Description List&lt;/h5>
+    
+           &lt;dl>
+            &lt;dt>Coffee&lt;/dt>
+            &lt;dd>- black hot drink&lt;/dd>
+            &lt;dt>Milk&lt;/dt>
+            &lt;dd>- white cold drink&lt;/dd>
+          &lt;/dl>
+           
+         &lt;h5>An Ordered HTML List&lt;/h5>
+           
+           &lt;ol type="1">
+             &lt;li>Coffee&lt;/li>
+             &lt;li>Tea&lt;/li>
+             &lt;li>Milk&lt;/li>
+           &lt;/ol> 
+           
+         &lt;h5>An Unordered HTML List&lt;/h5>
+        &lt;ul style="list-style-type:square; display: block;">
+          &lt;li>Coffee&lt;/li>
+          &lt;li>Tea&lt;/li>
+          &lt;li>Milk&lt;/li>
+        &lt;/ul>  
+    &lt;/body>
+    &lt;/html>
+  </pre></div>
+
+ <div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+  <dl>
+    <dt>Coffee</dt>
+    <dd>- black hot drink</dd>
+    <dt>Milk</dt>
+    <dd>- white cold drink</dd>
+  </dl> 
+ 
+ <ol type="1">
+   <li>Coffee</li>
+   <li>Tea</li>
+   <li>Milk</li>
+ </ol> 
+ <ul style="list-style-type:square; display: block;">
+   <li>Coffee</li>
+   <li>Tea</li>
+   <li>Milk</li>
+ </ul><br><br><br><br>
+</div></div>
+
+<div  id="HTML-Forms" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Forms</h1>&nbsp;
+<p>In order to group input elements and submit data, HTML uses a form element to encapsulate input and submission
+  elements. These forms handle sending the data in the specified method to a page handled by a server or handler.
+  This topic explains and demonstrates the usage of HTML forms in collecting and submitting input data.</p> <br>
+  <table>
+    <tr><th> Attribute</th> <th> Description</th></tr>
+    <tr><td>accept-</td> <td>charset Specifies the character encodings that are to be used for the form submission.</td></tr></td></tr>
+    <tr><td>action </td> <td>Specifies where to send the form-data when a form is submitted.</td></tr>
+    <tr><td>autocomplete </td> <td>Specifies whether a form should have autocomplete on or off.</td></tr>
+    <tr><td>enctype</td> <td> Specifies how the form-data should be encoded when submitting it to the server (only formethod="post").</td></tr>
+    <tr><td>method</td> <td> Specifies the HTTP method to use when sending form-data (POST or GET).</td></tr>
+    <tr><td>name </td> <td>Specifies the name of a form.</td></tr>
+    <tr><td>novalidate </td> <td>Specifies that the form should not be validated when submitted.</td></tr>
+    <tr><td>target </td> <td>Specifies where to display the response that is received after submitting the form</td></tr>
+  </table><br><br>
+<h3>input</h3><br>
+<p>The &lt;input> element is used to create various types of from controls, such as text inputs, checkboxs radio buttons and buttons. </p><br>
+<h3>Textarea</h3><br>
+<p>The textarea element is used to create a multi-line text input field within a form.</p><br>
+<h3>Button tag</h3><br>
+ <p>We can use the button tag to create a button within the HTML page or forms on the web page. We can use the button as a "submit" or "reset" or "cancel" button.</p>
+ <br><h3>select</h3><br>
+ <p>The select element defines a drop-down list and the option elements defines an option that can be selected.</p><br>
+<p> -by default, the first item in the drop-down  list in selected.</p><br>
+<p> -use the selected attribute to the option for a pre-selected option.</p><br>
+<p> -use the size attribute in select to specify the member of visible values.</p><br>
+<p> -use the multiple attribute the allow the user to select more than one value</p><br>
+ <h3>option</h3><br>
+ <p>The option tag defines an option in a select list. option element go inside a select, optgroup, and datalist element</p><br>
+ <h3>optgroup</h3><br>
+ <p>The optgroup tag is used to group related options in a select element (drop down list) <br><br>
+  Attribute :disable and label</p><br>
+<h3>Label</h3><br>
+ <p>The label element defines a label of several forms elements</p><br>
+ <h3>fieldset</h3><br>
+ <p>The fieldset element is used to group related data in a form.</p><br>
+  <h3>Legend</h3><br>
+<p>The Legend element defines a caption for the fieldset element.</p><br>
+ <h3>Iframe</h3><br>
+<p>The Iframe element is used to embed another HTML document within the current document.</p><br>
+<h3>datalist</h3><br>
+<p>The datalist element specifies A list of pre-defined options for an input.</p><br>
+<h3>output</h3><br>
+<p>The output element represents the result of a calculation</p><br>
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+      <pre>
+&lt;h3>form&lt;/h3>
+&lt;form>
+  &lt;label for="fname">First name&lt;/label&lt;br>
+  &lt;input type="text" id="fname" name="fname&lt;br>
+  &lt;label for="lname">Last name&lt;/label&lt;br>
+  &lt;input type="text" id="lname" name="lname">
+&lt;/form>
+
+&lt;h3>textarea&lt;/h3>
+&lt;textarea name="message" rows="10" cols="30">
+The cat was playing in the garden.
+&lt;/textarea>
+
+&lt;h3>button&lt;/h3>
+&lt;button type="button" onclick="alert('Hello World!')">Click Me&lt;/button>
+
+&lt;h3>select&lt;/h3>
+&lt;label for="cars">Choose a car&lt;/label>
+&lt;select id="cars" name="cars">
+  &lt;option value="volvo">Volvo&lt;/option>
+  &lt;option value="saab">Saab&lt;/option>
+  &lt;option value="fiat">Fiat&lt;/option>
+  &lt;option value="audi">Audi&lt;/option>
+&lt;/select>
+
+&lt;h3>optgroup&lt;/h3>
+&lt;label for="cars">Choose a car&lt;/label>
+&lt;select  name="cars" id="cars">
+  &lt;optgroup label="Swedish Cars">
+    &lt;option value="volvo">Volvo&lt;/option>
+    &lt;option value="saab">Saab&lt;/option>
+  &lt;/optgroup>
+  &lt;optgroup label="German Cars">
+    &lt;option value="mercedes">Mercedes&lt;/option>
+    &lt;option value="audi">Audi&lt;/option>
+  &lt;/optgroup>
+&lt;/select>
+
+&lt;h3>fieldset&lt;/h3>
+&lt;form action="/action_page.php">
+  &lt;fieldset>
+    &lt;legend>Personalia&lt;/legend>
+    &lt;label for="fname">First name&lt;/label>&lt;br>
+    &lt;input type="text" id="fname" name="fname" value="John&lt;br>
+    &lt;label for="lname">Last name&lt;/label&lt;br>
+    &lt;input type="text" id="lname" name="lname" value="Doe&lt;br&lt;br>
+    &lt;input type="submit" value="Submit">
+  &lt;/fieldset>
+&lt;/form&lt;
+
+&lt;h3> datalist&lt;/h3>
+&lt;label>Enter your Name: Select any member&lt;/label>
+&lt;/br>
+&lt;input type="text" id="MainTeam" list="Errorsea_Team">
+&lt;datalist id="Errorsea_Team">
+    &lt;option value="jyo">
+    &lt;option value="Mani">
+    &lt;option value="sai">
+&lt;/datalist>
+
+&lt;h3>output&lt;/h3>
+&lt;form action="/action_page.php"
+  oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+  0
+  &lt;input type="range"  id="a" name="a" value="50">
+  100 +
+  &lt;input type="number" id="b" name="b" value="50">
+  =
+  &lt;output name="x" for="a b&lt;/output>
+  &lt;br&lt;br>
+  &lt;input type="submit">
+&lt;/form>
+
+&lt;h3>&lt;frame&lt;/h3>
+&lt;iframe src="link" width="100%" height="300" style="border:1px solid black;">
+&lt;/iframe>
+      </pre></div>
+      <div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+        <h3>form</h3>
+<form>
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname">
+</form>
+
+<h3>textarea</h3>
+<textarea name="message" rows="10" cols="30">
+The cat was playing in the garden.
+</textarea>
+
+<h3>button</h3>
+<button type="button" onclick="alert('Hello World!')">Click Me!</button>
+
+<h3>select</h3>
+<label for="cars">Choose a car:</label>
+<select id="cars" name="cars">
+  <option value="volvo">Volvo</option>
+  <option value="saab">Saab</option>
+  <option value="fiat">Fiat</option>
+  <option value="audi">Audi</option>
+</select>
+
+<h3>optgroup</h3>
+<label for="cars">Choose a car:</label>
+<select  name="cars" id="cars">
+  <optgroup label="Swedish Cars">
+    <option value="volvo">Volvo</option>
+    <option value="saab">Saab</option>
+  </optgroup>
+  <optgroup label="German Cars">
+    <option value="mercedes">Mercedes</option>
+    <option value="audi">Audi</option>
+  </optgroup>
+</select>
+
+<h3>fieldset</h3>
+<form action="/action_page.php">
+  <fieldset>
+    <legend>Personalia:</legend>
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname" value="John"><br>
+    <label for="lname">Last name:</label><br>
+    <input type="text" id="lname" name="lname" value="Doe"><br><br>
+    <input type="submit" value="Submit">
+  </fieldset>
+</form>
+
+<h3> datalist</h3>
+<label>Enter your Name: Select any member</label>
+</br>
+<input type="text" id="MainTeam" list="Errorsea_Team">
+<datalist id="Errorsea_Team">
+    <option value="jyo">
+    <option value="Mani">
+    <option value="sai">
+</datalist>
+
+<h3>output</h3>
+<form action="/action_page.php"
+  oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+  0
+  <input type="range"  id="a" name="a" value="50">
+  100 +
+  <input type="number" id="b" name="b" value="50">
+  =
+  <output name="x" for="a b"></output>
+  <br><br>
+  <input type="submit">
+</form>
+
+<h3>iframe</h3>
+<iframe src="link" width="100%" height="300" style="border:1px solid black;">
+</iframe>
+      </div>
+</div>
+
+<div  id="HTML-Input Types" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Input Types</h1>&nbsp;
+ <h3> HTML Input Types</h3>
+ <br><p>Here are the different input types you can use in HTML:</p><br><br>
+<p><b>button</b>	A push button with no default behavior displaying the value of the value attribute, empty by default.</p><br>
+<p><b>checkbox</b>	A check box allowing single values to be selected/deselected.</p><br>	
+<p><b>color</b>	A control for specifying a color; opening a color picker when active in supporting browsers.</p><br>	
+<p><b>date</b>	A control for entering a date (year, month, and day, with no time). Opens a date picker or numeric wheels for year, month, day when active in supporting browsers.	</p><br>
+<p><b>datetime-local</b>	A control for entering a date and time, with no time zone. Opens a date picker or numeric wheels for date- and time-components when active in supporting browsers.</p><br>	
+<p><b>email</b>	A field for editing an email address. Looks like a text input, but has validation parameters and relevant keyboard in supporting browsers and devices with dynamic keyboards.</p><br>	
+<p><b>file</b>	A control that lets the user select a file. Use the accept attribute to define the types of files that the control can select.	</p><br>
+<p><b>hidden</b>	A control that is not displayed but whose value is submitted to the server. There is an example in the next column, but it's hidden!</p><br>	
+<p><b>image</b>	A graphical submit button. Displays an image defined by the src attribute. The alt attribute displays if the image src is missing.</p><br>	
+<p><b>month</b>	A control for entering a month and year, with no time zone.	</p><br>
+<p><b>number</b>	A control for entering a number. Displays a spinner and adds default validation. Displays a numeric keypad in some devices with dynamic keypads.	</p><br>
+<p><b>password</b>	A single-line text field whose value is obscured. Will alert user if site is not secure.</p><br>	
+<p><b>radio</b>	A radio button, allowing a single value to be selected out of multiple choices with the same name value.</p><br>	
+<p><b>range</b>	A control for entering a number whose exact value is not important. Displays as a range widget defaulting to the middle value. Used in conjunction min and max to define the range of acceptable values.</p><br>	
+<p><b>reset</b>	A button that resets the contents of the form to default values. Not recommended.</p><br>	
+<p><b>search</b>	A single-line text field for entering search strings. Line-breaks are automatically removed from the input value. May include a delete icon in supporting browsers that can be used to clear the field. Displays a search icon instead of enter key on some devices with dynamic keypads.</p><br>	
+<p><b>submit</b>	A button that submits the form.	</p><br>
+<p><b>tel</b>	A control for entering a telephone number. Displays a telephone keypad in some devices with dynamic keypads.</p><br>	
+<p><b>text</b>	The default value. A single-line text field. Line-breaks are automatically removed from the input value.</p><br>	
+<p><b>time</b>	A control for entering a time value with no time zone.</p><br>	
+<p><b>url</b>	A field for entering a URL. Looks like a text input, but has validation parameters and relevant keyboard in supporting browsers and devices with dynamic keyboards.	</p><br>
+<p><b>week</b>	A control for entering a date consisting of a week-year number and a week number with no time zone.</p><br><br>	
+
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+  <pre>
+    &lt;input type="button">
+    &lt;input type="checkbox">
+    &lt;input type="color">
+    &lt;input type="date">
+    &lt;input type="datetime-local">
+    &lt;input type="email">
+    &lt;input type="file">
+    &lt;input type="hidden">
+    &lt;input type="image">
+    &lt;input type="month">
+    &lt;input type="number">
+    &lt;input type="password">
+    &lt;input type="radio">
+    &lt;input type="range">
+    &lt;input type="reset">
+    &lt;input type="search">
+    &lt;input type="submit">
+    &lt;input type="tel">
+    &lt;input type="text">
+    &lt;input type="time">
+    &lt;input type="url">
+    &lt;input type="week">
+    </pre></div>
+    <div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+      
+<input type="button"><br><br>
+<input type="checkbox"><br><br>
+<input type="color"><br><br>
+<input type="date"><br><br>
+<input type="datetime-local"><br><br>
+<input type="email"><br><br>
+<input type="file"><br><br>
+<input type="hidden"><br><br>
+<input type="image"><br><br>
+<input type="month"><br><br>
+<input type="number"><br><br>
+<input type="password"><br><br>
+<input type="radio"><br><br>
+<input type="range"><br><br>
+<input type="reset"><br><br>
+<input type="search"><br><br>
+<input type="submit"><br><br>
+<input type="tel"><br><br>
+<input type="text"><br><br>
+<input type="time"><br><br>
+<input type="url"><br><br>
+<input type="week"><br><br>
+
+    </div>
+</div>
+
+
+<div  id="HTML-Semantic" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Semantic</h1>&nbsp;
+  <p>Semantic HTML s the use of HTML markup to reinforce the meaning of the information in web pages rather than merely efine its presentation or look. Its helps improve accessibility, search engine optimization, and the clarity of the code.</p>
+  <br><p>Semantic elements in HTML5 are tags that provide meaning to the content they, enclosed, such as<br>
+   &lt;header>, &lt;footer>, &lt;nav>, &lt;article>, &lt;section>, &lt;aside>, and &lt;main></p><br><br>
+   <br> <h3>header, footer tag</h3> <br>
+<p>The &lt;header> element represents introductory content at the beginning of a page or section, while the &lt;footer> element represents concluding content at the end of a page or section.</p>
+<br><h3>nav tag</h3> <br>
+<p>The &lt;nav> element is used to define a section of navigation links within a document.</p>
+<br><h3>section tag</h3> <br>
+<p> The &lt;section> element is used to define the thematic grouping of content within a document, such as chapters, headers, footers, or any other grouping of content.</p>
+<br><h3>article tag</h3> <br>
+<p>The &lt;article> element is used to define independent, self-contained  content that can be distributed and reused independently. </p>
+<br><h3>aside tag</h3> <br>
+<p>The aside element is used to define content that is tangentially related to the content around it, such as sidebars, pull quotes, or advertisements.</p>
+<br><h3>main tag</h3> <br>
+<p>The main element is used to define the main content area of a document executing any content that is repeated  across multiple or navigation link.</p>
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+  <pre>
+&lt;!DOCTYPE html>
+&lt;html>
+&lt;head>
+&lt;style>
+.all-browsers {
+  margin: 0;
+  padding: 5px;
+  background-color: lightgray;
+}
+
+.all-browsers > h1, .browser {
+  margin: 10px;
+  padding: 5px;
+}
+
+.browser {
+  background: white;
+}
+
+.browser > h2, p {
+  margin: 4px;
+  font-size: 90%;
+}
+aside {
+  width: 30%;
+  padding-left: 15px;
+  margin-left: 15px;
+  float: right;
+  font-style: italic;
+  background-color: lightgray;
+}
+&lt;/style>
+&lt;/head>
+&lt;body>
+&lt;nav>             <b style="color: #04AA6D;"> &lt;!--nav element  --&gt;</b>
+  &lt;a href="/html/">HTML&lt;/a> 
+  &lt;a href="/css/">CSS&lt;/a> 
+  &lt;a href="/js/">JavaScript&lt;/a> 
+  &lt;a href="/jquery/">jQuery&lt;/a>
+&lt;/nav>
+&lt;main>     <b style="color: #04AA6D;"> &lt;!--main element--&gt;</b>
+<b style="color: #04AA6D;"> &lt;!--aside element--&gt;</b>
+&lt;aside>     
+&lt;h4>Epcot Center&lt;/h4>
+&lt;p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events&lt;/p>
+&lt;/aside>
+<b style="color: #04AA6D;"> &lt;!--section element--&gt;</b>
+&lt;section>
+&lt;h1>WWF&lt;/h1>
+&lt;p>The World Wide Fund for Nature (WWF) is an international organization working on issues regarding the conservation, research and restoration of the &lt;ronment, formerly named the World Wildlife Fund. WWF was founded in 1961&lt;/p>
+&lt;/section>
+<b style="color: #04AA6D;"> &lt;!-- article element--&gt;</b>
+&lt;article class="all-browsers">
+  &lt;h1>Most Popular Browsers&lt;/h1>
+  &lt;article class="browser">
+    &lt;h2>Google Chrome&lt;/h2>
+    &lt;p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today&lt;/p>
+  &lt;/article>
+  &lt;article class="browser">
+    &lt;h2>Mozilla Firefox&lt;/h2>
+    &lt;p>Mozilla Firefox is an open-source web browser developed by Mozilla. Firefox has been the second most popular web browser since January, 2018&lt;/p>
+  &lt;/article>
+&lt;/article>
+<b style="color: #04AA6D;"> &lt;!-- A header for an article tag --&gt;</b>
+&lt;article>
+  &lt;header>
+    &lt;h1>What Does WWF Do&lt;/h1>
+    &lt;p>WWF's mission&lt;/p>
+  &lt;/header>
+  &lt;p>WWF's mission is to stop the degradation of our planet's natural environment, and build a future in which humans live in harmony with nature&lt;/p>
+&lt;/article>
+&lt;/main>
+<b style="color: #04AA6D;"> &lt;!--footer tag--&gt;</b>
+&lt;footer>
+  &lt;p>Author: Hege Refsnes&lt;/p>
+  &lt;p&lt;a href="mailto:hege@example.com">hege@example.com&lt;/a&lt;/p>
+&lt;/footer>
+&lt;/body>
+&lt;/html>
+  </pre></div>
+  <div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+    <style>
+      .all-browsers {
+        margin: 0;
+        padding: 5px;
+        background-color: lightgray;
+      }
+      
+      .all-browsers > h1, .browser {
+        margin: 10px;
+        padding: 5px;
+      }
+      
+      .browser {
+        background: white;
+      }
+      
+      .browser > h2, p {
+        margin: 4px;
+        font-size: 90%;
+      }
+      .navi {
+        width: 30%;
+        padding-left: 15px;
+        margin-left: 15px;
+        float: right;
+        font-style: italic;
+        background-color: lightgray;
+      }
+      </style>
+      <nav>
+        <a href="/html/">HTML</a> |
+        <a href="/css/">CSS</a> |
+        <a href="/js/">JavaScript</a> |
+        <a href="/jquery/">jQuery</a>
+      </nav><br><br>
+      <main>
+      <aside class="navi">
+      <h4>Epcot Center</h4>
+      <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+      </aside>
+      <section>
+      <h1>WWF</h1>
+      <p>The World Wide Fund for Nature (WWF) is an international organization working on issues regarding the conservation, research and restoration of the environment, formerly named the World Wildlife Fund. WWF was founded in 1961.</p>
+      </section>
+      <article class="all-browsers">
+        <h1>Most Popular Browsers</h1>
+        <article class="browser">
+          <h2>Google Chrome</h2>
+          <p>Google Chrome is a web browser developed by Google, released in 2008. Chrome is the world's most popular web browser today!</p>
+        </article>
+        <article class="browser">
+          <h2>Mozilla Firefox</h2>
+          <p>Mozilla Firefox is an open-source web browser developed by Mozilla. Firefox has been the second most popular web browser since January, 2018.</p>
+        </article>
+      </article>
+      <article>
+        <header>
+          <h1>What Does WWF Do?</h1>
+          <p>WWF's mission:</p>
+        </header>
+        <p>WWF's mission is to stop the degradation of our planet's natural environment,
+        and build a future in which humans live in harmony with nature.</p>
+      </article>
+      </main><br><br>
+      <footer>
+        <p>Author: Hege Refsnes</p>
+        <p><a href="mailto:hege@example.com">hege@example.com</a></p>
+      </footer>
+  </div>
+
+  <br><br> <h3>style</h3><br>
+<p>A style sheet is used to build transportable, a consistent and well-designed style template. We can use these templates on several different web pages. It explains the formatting of a document written in HTML language.</p>
+<br><h3>span tag</h3><br>
+<p>We can use the span tag for the following things:<br><br>
+ Highlight any color of the text<br><br>For adding background on specific text<br><br>For adding color on specific text</p>
+ <br><h3>div</h3><br>
+<p>The &lt;div> element is used as a container that divides an HTML document into sections and is short for "division". &lt;div> elements can contain flow content such as headings, paragraphs, links, images, etc</p>
+<br><h3>hgroup</h3><br>
+<p>Use the hgroup element to mark that the heading and the paragraph are related</p>
+<br><h3>search</h3><br>
+<p>The <search> tag is used to specify that here comes a set of elements that is related to search.<br><br>
+Elements inside a <search> elements can typically be form elements used to perform a search.</p>
+<br><h3>datails</h3><br>
+<p>The &lt;details> tag is often used to create an interactive widget that the user can open and close. By default, the widget is closed. When open, it expands, and displays the content within.</p>
+<br><h3>summary</h3><br>
+<p>The &lt;summary> tag defines a visible heading for the &lt;details> element. The heading can be clicked to view/hide the details.</p>
+<br><h3>dialog</h3><br>
+<p>The &lt;dialog> tag defines a dialog box or subwindow.<br><br>The &lt;dialog> element makes it easy to create popup dialogs and modals on a web page.</p>
+<br><h3>data</h3><br>
+<p>This element provides both a machine-readable value for data processors, and a human-readable value for rendering in a browser.</p>
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+      <pre>
+
+&lt;ul>
+  &lt;li><data value="21053">Tomato&lt;/data&lt;/li>
+  &lt;li><data value="21054">potato&lt;/data&lt;/li>
+&lt;/ul>
+
+&lt;hgroup>
+  &lt;h2>Norway</h2>
+  &lt;p>The land with the midnight sun&lt;/p>
+&lt;/hgroup>
+
+&lt;search>
+  &lt;form>
+    &lt;input name="fsrch" id="fsrch" placeholder="Search W3Schools">
+  &lt;/form>
+&lt;/search>
+
+&lt;details>
+  &lt;summary>Epcot Center&lt;/summary>
+  &lt;p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events&lt;/p>
+&lt;/details>
+
+&lt;dialog open>This is an open dialog window&lt;/dialog>
+
+
+      </pre></div>
+<div class="output" style="border:solid 2px black ;padding: 30px;margin-top: 50px;padding-left: 100px;">
+  <div style="left: 50pc;">
+  <dialog open>This is an open dialog window</dialog>
+ </div>
+<ul style="float: left; display: block;">
+  <li><data value="21053">Tomato</data></li>
+  <li><data value="21054">potato</data></li>
+</ul><br><br>
+  
+  <hgroup>
+  <h2>Norway</h2>
+  <p>The land with the midnight sun.</p>
+</hgroup>
+
+<search>
+  <form>
+    <input name="fsrch" id="fsrch" placeholder="Search W3Schools">
+  </form>
+</search>
+
+<details>
+  <summary>Epcot Center</summary>
+  <p>Epcot is a theme park at Walt Disney World Resort featuring exciting attractions, international pavilions, award-winning fireworks and seasonal special events.</p>
+</details>
+
+</div>
+</div>
+
+
+<div  id="HTML-Meta Tags" class="tabcontent">
+  <h1 style="padding: 40px;">HTML Meta Tags</h1>&nbsp;
+  <h3>head tag</h3> <br>
+ <p>The HTML  &lt;head> element is a container for the following elements:  &lt;meta>,  &lt;title>,  &lt;link>,  &lt;script>,  &lt;base>,  &lt;style></p>
+   <br> <br><h3>meta tag</h3> <br>
+  <p>The &lt;meta> element is typically used to specify the character set, page description, keywords, author of the document, and viewport settings.</p><br><br>
+<table>
+<tr><th>Attribute</th><th>Value	Description</th></tr>
+<tr><td>charset</td><td>	character_set</td><td>	Specifies the character encoding for the HTML document</td></tr>
+<tr><td>content</td><td>	text</td><td>	Specifies the value associated with the http-equiv or name attribute</td></tr>
+<tr><td>http-equiv</td><td>content-security-policy<br>
+content-type<br>
+default-style<br>
+refresh	</td><td>Provides an HTTP header for the information/value of the content attribute</td></tr>
+<tr><td>name</td><td>	application-name<br>
+author<br>
+description<br>
+generator<br>
+keywords<br>
+viewport</td><td>	Specifies a name for the metadata</td></tr>
+</table>
+&nbsp;&nbsp;<h4>Example</h4>&nbsp;
+<div class="code" style="width: 150pc;  background-color: black;color:white;border:solid 1px black ;padding: 30px;padding-left: 70px;font-size: larger;">
+  <pre>
+&lt;!DOCTYPE html>
+&lt;html>
+&lt;head>
+  &lt;meta charset="UTF-8">
+  &lt;meta http-equiv="refresh" content="30">   &lt;!--Refresh document every 30 seconds:--&gt;
+  &lt;meta name="description" content="Free Web tutorials">
+  &lt;meta name="keywords" content="HTML,CSS,XML,JavaScript">
+  &lt;meta name="author" content="John Doe">           
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0">
+&lt;/head>
+&lt;body>
+
+&lt;!--The width=device-width part sets the width of the page to follow the screen-width of the device--&gt;
+&lt;!--The initial-scale=1.0 part sets the initial zoom level when the page is first loaded by the browser.--&gt;
+&lt;/body>
+&lt;/html>
+  </pre></div>  
+</div>
+</div>
+  <footer style="background-color: rgb(62, 97, 117);">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h1>JK</h1>
+     <h4>Tutorials</h4>
+      <p>Learn, Practice & Succeed</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" class="icons"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://www.instagram.com/" class="icons"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="https://www.linkedin.com/"class="icons"><ion-icon name="logo-linkedin"></ion-icon></a>
+        <a href="https://github.com/" class="icons"><ion-icon name="logo-github"></ion-icon></a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Languages</h3>
+      <a href="../html/c_tutorial.html" class="learn">C</a>
+      <a href="../html/" onclick="comingSoon(event,'C++')" class="learn">C++</a>
+      <a href="../html/"  onclick="comingSoon(event,'Java')" class="learn">Java</a>
+      <a href="../html/" onclick="comingSoon(event,'Python')"  class="learn">Python</a>
+      <a href="../html/" onclick="comingSoon(event,'PHP')" class="learn">PHP</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Web Technologies</h3>
+      <a href="html_tutorial.html" class="learn">HTML</a>
+      <a href="../html/" onclick="comingSoon(event,'CSS')" class="learn">CSS</a>
+      <a href="../html/" onclick="comingSoon(event,'JavaScript')" class="learn">JavaScript</a>
+      <a href="../html/" onclick="comingSoon(event,'Bootstrap')" class="learn">Bootstrap</a>
+      <a href="../html/" onclick="comingSoon(event,'React')"  class="learn">React</a>
+      <a href="../html/" onclick="comingSoon(event,'jQuery')" class="learn">jQuery</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Database</h3>
+      <a href="../html/" onclick="comingSoon(event,'DBMS')"  class="learn">DBMS</a>
+      <a href="../html/" onclick="comingSoon(event,'MySQL')" class="learn">MySQL</a>
+      <a href="../html/" onclick="comingSoon(event,'SQL')" class="learn">SQL</a>
+      <a href="../html/" onclick="comingSoon(event,'MongoDB')" class="learn">MongoDB</a>
+    </div>
+
+    <div class="footer-section">
+      <h3 id="Contact">Contact</h3>
+      <p>Email: <a href="mailto:jktutorial@gmail.com" style="color: white;">support@deeptips.com</a></p>
+      <p>Phone: +91-1234567890</p>
+      <p>Location: Kadapa, India</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Tips. All rights reserved.</p>
+  </div>
+</footer>
+  <script src="../js/tutorial.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
+</div>
+</body>
+</html>

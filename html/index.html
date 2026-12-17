@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JK_Learning_Point</title>
+  <link rel="stylesheet" href="../css/main1.css"/>
+</head>
+<body>
+  <div class="project">
+        <nav class="navbar">
+           <!-- logo -->
+           <div class="logo">JK 
+               <p>Learning Point</p>
+           </div>
+    <!-- navibar -->
+           <div class="menu">
+             <ul class="navbar-menu">
+                    <li><a href="../html/index.html">Home</a></li>
+                    <li>
+                        <a href="#" onclick="toggleSubmenu(event, 'tutorials')">Tutorials</a>
+                        <ul class="submenu" id="tutorials">
+                            <li><a href="../html/html_tutorial.html">HTML</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a></li>
+                            <li><a href="../html/c_tutorial.html">C</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'C++')">C++</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'Java')">Java</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'Python')">Python</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'Git')">Git</a></li>
+                            <li><a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a></li>
+                       </ul>
+                   </li>
+                   <li>
+                      <a href="#" onclick="toggleSubmenu(event, 'interview')">Interview Questions</a>
+                      <ul class="submenu" id="interview">
+                            <li><a href="interview_QA/html_QA.html">HTML</a></li>
+                            <li><a href="../html/interview_QA/css_QA.html">CSS</a></li>
+                            <li><a href="../html/interview_QA/js_QA.html">JavaScript</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C')">C</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C++')">C++</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Java')">Java</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Python')">Python</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'JQUERY')">jQuery</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Git')">Git</a></li>
+                            <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Linux')">Linux</a></li>
+                       </ul>
+                   </li>
+                   <li><a href="#Contact" >Contact</a></li>
+               </ul>
+
+               <input type="text" id="searchInput" placeholder="Search..." name="search" class="srch"  autocomplete="off">
+                <div id="searchResults"></div>
+                <a href="../html/login.html" id="authLink" class="btnn">Login</a>
+           </div>
+       </nav>
+
+       <!-- Subnavigation -->
+
+       <div class="sub_Navigation">
+            <div id="scroll_left_btn" class="scroll-btn">&#10094;</div>
+            <div id="scroll_right_btn" class="scroll-btn">&#10095;</div>
+
+            <div id="subnav">
+                <a href="html_tutorial.html">HTML</a>
+                <a href="../html/" onclick="comingSoon(event,'CSS')">CSS</a>
+                <a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript</a>
+                <a href="c_tutorial.html">C</a>
+                <a href="../html/" onclick="comingSoon(event,'C++')">C++</a>
+                <a href="../html/" onclick="comingSoon(event,'Java')">Java</a>
+                <a href="../html/" onclick="comingSoon(event,'Python')">Python</a>
+                <a href="../html/" onclick="comingSoon(event,'PHP')">PHP</a>
+                <a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL</a>
+                <a href="../html/" onclick="comingSoon(event,'SQL')">SQL</a>
+                <a href="../html/" onclick="comingSoon(event,'MongoDB')">MongoDB</a>
+                <a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap</a>
+                <a href="../html/" onclick="comingSoon(event,'React')">React</a>
+                <a href="../html/" onclick="comingSoon(event,'jQuery')">jQuery</a>
+                <a href="../html/" onclick="comingSoon(event,'Excel')">Excel</a>
+                <a href="../html/" onclick="comingSoon(event,'XML')">XML</a>
+                <a href="../html/" onclick="comingSoon(event,'Git')">Git</a>
+                <a href="../html/" onclick="comingSoon(event,'Linux')">Linux</a>
+                <a href="../html/" onclick="comingSoon(event,'DSA')">DSA</a>
+                <a href="../html/" onclick="comingSoon(event,'Aptitude')">Aptitude</a>
+                <a href="../html/" onclick="comingSoon(event,'Reasoning')">Reasoning</a>
+                <a href="../html/" onclick="comingSoon(event,'Verbal')">Verbal</a>
+           </div>
+       </div>
+     <!-- RIGHT MAIN CONTENT -->
+       <div class="container"> 
+            <section class="cnt">
+                <img src="../images/indeximage.jpg" alt="Webpage Banner" />      
+              <article style="margin-left: 60px;">
+                    <h1>Start <span style="color:#0e6be4;">learning</span></h1>
+                    <div class="lang" style="background-color:#b7e4ee;">
+                        <h2>HTML</h2>
+                        <p>The language for building web pages</p>
+                        <button class="clck" onclick="document.location='html_tutorial.html'">Learn HTML</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#bee3e5d5;">
+                        <h2>CSS</h2>
+                        <p>The l
+                         anguage for styling web pages</p>
+                        <button class="clck" onclick="comingSoon(event,'CSS')">Learn CSS</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#a7c7d2;">
+                        <h2>JavaScript</h2>
+                        <p>The language for programming web pages</p>
+                        <button class="clck" onclick="comingSoon(event,'JavaScript')">Learn JS</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#bef2f2;">
+                       <h2>PHP</h2>
+                       <p>A web server programming language</p>
+                       <button class="clck" onclick="comingSoon(event,'PHP')">Learn PHP</button>
+                  </div>
+
+                  <div class="lang" style="background-color:#b1ced4;">
+                        <h2>SQL</h2>
+                        <p>A language for accessing databases</p>
+                        <button class="clck" onclick="comingSoon(event,'SQL')">Learn SQL</button>
+                  </div>
+
+                  <div class="lang" style="background-color:#aec1c6;">
+                       <h2>C</h2>
+                       <p>A programming language</p>
+                       <button class="clck" onclick="document.location='c_tutorial.html'">Learn C</button>
+                  </div>
+
+                   <div class="lang" style="background-color:#82b8c6;">
+                       <h2>C++</h2>
+                       <p>A programming language</p>
+                       <button class="clck" onclick="comingSoon(event,'C++')">Learn C++</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#7fbace;">
+                       <h2>Java</h2>
+                       <p>A programming language</p>
+                       <button class="clck" onclick="comingSoon(event,'Java')">Learn Java</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#a5d8dd;">
+                       <h2>Python</h2>
+                       <p>A programming language</p>
+                       <button class="clck" onclick="comingSoon(event,'Python')">Learn Python</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#9dc1d3;">
+                        <h2>Bootstrap</h2>
+                        <p>A CSS framework for web design</p>
+                        <button class="clck" onclick="comingSoon(event,'Bootstrap')">Learn Bootstrap</button>
+                   </div>
+
+                    <div class="lang" style="background-color:#81a3b9;">
+                        <h2>jQuery</h2>
+                        <p>A JavaScript library</p>
+                        <button class="clck" onclick="comingSoon(event,'jquery')">Learn jQuery</button>
+                   </div>
+
+                   <div class="lang" style="background-color:#c3e8f0;">
+                        <h2>Git</h2>
+                        <p>A DevOps version control tool</p>
+                        <button class="clck" onclick="comingSoon(event,'Git')">Learn Git</button>
+                   </div>
+               </article>
+          </section>
+   
+           <!-- LEFT SIDEBAR -->
+           <aside class="side">
+               <div class="learn-aside">
+                    <a href="../html/login.html"><b style="color: #0e6be4;">PDF Download and Quizzes</b></a><br>
+                    <b>Choose The Tutorials</b>
+                    <p><a href="../html/html_tutorial.html">HTML Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'CSS')">CSS Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'JavaScript')">JavaScript Tutorial</a></p>
+                    <p><a href="../html/c_tutorial.html">C Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'C++')">C++ Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'Java')">Java Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'MySQL')">MySQL Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'PHP')">PHP Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'Python')">Python Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'Bootstrap')">Bootstrap Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'Git')">Git Tutorial</a></p>
+                    <p><a href="../html/" onclick="comingSoon(event,'Linux')">Linux Tutorial</a></p>
+               </div>
+               <div class="iqa-aside" style="margin-top: 60px;">
+                    <b>Interview Questions</b>
+                    <p><a href="../html/interview_QA/HR_QA.html">HR Interview Questions</a></p>
+                    <p><a href="../html/interview_QA/" onclick="comingSoon(event,'Technical Interview Questions')">Technical Interview Questions</a></p>
+                    <ol>
+                        <li><a href="../html/interview_QA/html_QA.html">HTML</a></li>
+                        <li><a href="../html/interview_QA/css_QA.html">CSS</a></li>
+                        <li><a href="../html/interview_QA/js_QA.html">JavaScript</a></li>
+                        <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C')">C</a></li>
+                        <li><a href="../html/interview_QA/" onclick="comingSoon(event,'C++')">C++</a></li>
+                        <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Java')">Java</a></li>
+                        <li><a href="../html/interview_QA/" onclick="comingSoon(event,'MySQL')">MySQL</a></li>
+                        <li><a href="../html/interview_QA/" onclick="comingSoon(event,'PHP')">PHP</a></li>
+                        <li><a href="../html/interview_QA/" onclick="comingSoon(event,'Python')">Python</a></li>                       
+                   </ol>
+               </div>
+
+               <div class="prepar-aside" style="margin-top: 60px;">
+                    <b>Preparation</b>
+                    <p><a href="../html/interview_QA/" onclick="comingSoon(event,'Aptitude')">Aptitude</a></p>
+                    <p><a href="../html/interview_QA/" onclick="comingSoon(event,'Reasoning')">Reasoning</a></p>
+                    <p><a href="../html/interview_QA/" onclick="comingSoon(event,'Verbal Ability')">Verbal Ability</a></p>
+                    <p><a href="../html/interview_QA/" onclick="comingSoon(event,'Company Questions')">Company Questions</a></p>
+               </div>
+          </aside>
+      </div>
+<footer style="background-color: rgb(62, 97, 117);">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h1>JK</h1>
+     <h4>Tutorials</h4>
+      <p>Learn, Practice & Succeed</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/" class="icons"><ion-icon name="logo-facebook"></ion-icon></a>
+        <a href="https://www.instagram.com/" class="icons"><ion-icon name="logo-instagram"></ion-icon></a>
+        <a href="https://www.linkedin.com/"class="icons"><ion-icon name="logo-linkedin"></ion-icon></a>
+        <a href="https://github.com/" class="icons"><ion-icon name="logo-github"></ion-icon></a>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>Languages</h3>
+      <a href="../html/c_tutorial.html" class="learn">C</a>
+      <a href="../html/" onclick="comingSoon(event,'C++')" class="learn">C++</a>
+      <a href="../html/"  onclick="comingSoon(event,'Java')" class="learn">Java</a>
+      <a href="../html/" onclick="comingSoon(event,'Python')"  class="learn">Python</a>
+      <a href="../html/" onclick="comingSoon(event,'PHP')" class="learn">PHP</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Web Technologies</h3>
+      <a href="html_tutorial.html" class="learn">HTML</a>
+      <a href="../html/" onclick="comingSoon(event,'CSS')" class="learn">CSS</a>
+      <a href="../html/" onclick="comingSoon(event,'JavaScript')" class="learn">JavaScript</a>
+      <a href="../html/" onclick="comingSoon(event,'Bootstrap')" class="learn">Bootstrap</a>
+      <a href="../html/" onclick="comingSoon(event,'React')"  class="learn">React</a>
+      <a href="../html/" onclick="comingSoon(event,'jQuery')" class="learn">jQuery</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Database</h3>
+      <a href="../html/" onclick="comingSoon(event,'DBMS')"  class="learn">DBMS</a>
+      <a href="../html/" onclick="comingSoon(event,'MySQL')" class="learn">MySQL</a>
+      <a href="../html/" onclick="comingSoon(event,'SQL')" class="learn">SQL</a>
+      <a href="../html/" onclick="comingSoon(event,'MongoDB')" class="learn">MongoDB</a>
+    </div>
+
+    <div class="footer-section">
+      <h3 id="Contact">Contact</h3>
+      <p>Email: <a href="mailto:jktutorial@gmail.com" style="color: white;">support@deeptips.com</a></p>
+      <p>Phone: +91-1234567890</p>
+      <p>Location: Kadapa, India</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2024 Tips. All rights reserved.</p>
+  </div>
+</footer>
+  <script src="../js/tutorial.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
+</div>
+</body>
+</html>
+
